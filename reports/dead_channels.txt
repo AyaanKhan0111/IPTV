@@ -1,4 +1,4 @@
-# 2026-11-29T09:57:32+00:00 - 997 dead streams
+# 2026-11-29T21:38:30+00:00 - 993 dead streams
 
 &flix (1080p)	ClientConnectorDNSError	https://playyonogames.in/z5/stream.m3u8?id=0-9-channel_2105335046
 &flix (480p)	timeout	https://edge3-moblive.yuppcdn.net/drm/smil:nflixdrm.smil/index.m3u8
@@ -23,7 +23,6 @@
 9X Tashan	http 403	https://9xjio.wiseplayout.com/9X_Tashan/master.m3u8
 9XM (576p)	ClientConnectorDNSError	https://d35j504z0x2vu2.cloudfront.net/v1/manifest/0bc8e8376bd8417a1b6761138aa41c26c7309312/9xm/23886666-8fc5-470f-aab1-bd637ed607b1/3.m3u8
 A&E	http 502	https://cache0.wonvt.st/live/0c4r73315dt0we0fitn3j/master.m3u8
-A&E Latin America	http 404	http://190.93.224.42/AYE/index.m3u8
 A-Plus TV	http 400	http://115.42.65.142:9981/stream/channelid/113328724
 A-Plus TV	http 400	http://103.86.135.164:9981/stream/channelid/1522598263?profile=pass&ticket=8F210F02E7EF3471D45EFD9B293E0E07CE3532BF
 Aadinath TV (396p)	http 404	https://keralive.com/yupp/tv.php?c=aadinath-tv&e=.m3u8
@@ -49,13 +48,13 @@ AMC Cupid	ClientConnectorDNSError	https://a9c2affc.wurl.com/master/f36d25e7e52f1
 AMC Latin America	http 404	http://15.204.246.24:8080/AMCHD/index.m3u8
 AMC Latin America	http 404	http://45.171.108.253:8888/AMC/index.m3u8
 AMC Reality	ClientConnectorDNSError	https://c9672376.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BTUNSZWFsaXR5X0hMUw/playlist.m3u8
-AMN TV	http 404	https://live.onecloudlive.in/amn/amntv/index.m3u8
+American Horrors	timeout	http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
+AMN TV	timeout	https://live.onecloudlive.in/amn/amntv/index.m3u8
 Anand TV (1080p)	ClientConnectorDNSError	https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/anand-tv/playlist.m3u8
 Anand Wari TV	http 403	https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8
 Ananda TV	timeout	http://103.99.249.139/anandatv/index.m3u8
 Anandpur Live	http 404	https://mumt05.tangotv.in/87NeALx2ANANDPURLIVE/index.m3u8
 Andy Haryana	http 403	https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8
-Aneflix Live	timeout	https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
 Animal Planet	http 404	http://37.49.224.5/stream/10/index.m3u8
 Animal Planet Latin America	http 403	http://190.128.214.97:64333/play/a01n/index.m3u8
 Anjan TV (576p)	http 404	https://cdn-1.pishow.tv/live/993/master.m3u8
@@ -110,12 +109,10 @@ BBC Three	http 403	https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips
 BBC Two	http 403	https://vs-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/iptv_hd_abr_v1.mpd
 BBC Two	http 403	https://vs-cmaf-push-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_two_hd/pc_hd_abr_v2.mpd
 beIN Sports 1 Turk	timeout	http://57.129.0.61:1990/stream/117/index.m3u8
-beIN Sports USA	http 404	https://tvsen6.aynaott.com/beinsports/index.m3u8
 Benin TV Junior	http 403	https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
 Bhagyam TV	http 404	https://bhagyam.iptv.pics/bhagyam/index.m3u8
 Bhakthi Siri	http 404	https://mumbai-edge.smartplaytv.in/Bhakthisiri/index.m3u8
 Bhakthi TV (720p)	http 404	https://cdn-1.pishow.tv/live/397/master.m3u8
-Bhakti Play	http 504	https://cc-pisq3rszc5kpz.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-pisq3rszc5kpz/OTM/OTM_BhaktiFlix-SCTE_SAMSUNG/playlist.m3u8
 Bhakti Play	http 404	https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8
 Bharat Samachar	http 403	https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8
 BIG TV (720p)	http 404	https://cdn-1.pishow.tv/live/1059/master.m3u8
@@ -134,7 +131,6 @@ BSTV	ClientConnectorDNSError	https://lbgo.bozztv.com/ssh101/ssh101/bstv/playlist
 Bumblebee TV Country Boy Kids Video.us	ClientConnectorDNSError	https://stitcheraws.unreel.me/wse-node02.powr.com/live/5bf225aed5eeee0f5a4094bd/playlist.m3u8
 BX Arts	http 403	https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8
 BX Culture	http 403	https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8
-Canal Infantil	timeout	http://179.1.196.222:9000/play/a02y/index.m3u8
 Canal Infantil	http 403	http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/canalinfantil/playlist.m3u8
 Capital TV HD	http 404	https://streaming.tvnepal.com:19360/capitaltv/capitaltv.m3u8
 Capital TV HD	http 404	https://streaming.tvnepal.com:19360/capitaltv/720p.m3u8
@@ -185,7 +181,6 @@ Colors Cineplex Superhits (576p)	timeout	http://163.61.227.29:8000/play/a04c/ind
 Colors HD (1080p)	ClientConnectorError	http://103.167.255.18:8085/play/a0kf/index.m3u8
 Colors Rishtey	ServerDisconnectedError	http://163.61.226.31:9981/stream/channelid/297962113?profile=pass
 Colors Rishtey Asia (1080p) [Not 24/7]	timeout	http://103.140.254.2:3500/live/279.m3u8
-Comedy Central Latin America	http 404	http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 Cops	ClientConnectorDNSError	https://langleyproductions-cops-2-eu.rakuten.wurl.tv/playlist.m3u8
 Cops	http 504	https://a7d6af1c184e465db4f39316a5181c1f.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_COPS/playlist.m3u8
 CS History	http 404	https://sktv.mxnticek.eu/new/stream.php?ch=CS%20History
@@ -198,6 +193,7 @@ Dave Ⓢ	timeout	http://92.114.85.81:8000/play/a044/index.m3u8
 DAZN 1	timeout	http://45.142.104.86/stream/25/index.m3u8
 DAZN 1	http 404	http://50.7.120.34:8080/DAZN1/index.m3u8
 DAZN 2	timeout	http://45.142.104.86/stream/15/index.m3u8
+DAZN 3	http 404	http://23.237.104.106:8080/DAZN_3/index.m3u8
 DAZN Combat	http 404	https://jmp2.uk/plu-64805922536e0c0008a1a1e6.m3u8
 DAZN Combat	http 404	https://jmp2.uk/plu-648056f0f77b61000828f1ba.m3u8
 DAZN F1	ClientConnectorDNSError	https://tvorb.net/ZTV/6918-live.m3u8
@@ -218,7 +214,7 @@ DD Punjabi	ServerDisconnectedError	http://163.61.226.31:9981/stream/channelid/20
 DD Rajasthan (720p)	http 404	https://cdn-1.pishow.tv/live/34/master.m3u8
 DD Sports (720p)	http 404	https://cdn-6.pishow.tv/live/13/master.m3u8
 DD Tripura	http 404	https://fta.ektv.in/live/661/master.m3u8
-DD Urdu	http 404	https://mumbai-edge.smartplaytv.in/DDUrdu/index.m3u8
+DD Urdu	timeout	https://mumbai-edge.smartplaytv.in/DDUrdu/index.m3u8
 DD Urdu (720p)	http 404	https://cdn-4.pishow.tv/live/8/master.m3u8
 DD Uttar Pradesh (720p)	http 404	https://cdn-1.pishow.tv/live/36/master.m3u8
 DD Uttarakhand (720p)	http 404	https://cdn-1.pishow.tv/live/17/master.m3u8
@@ -231,14 +227,13 @@ Dhool TV	http 404	https://fta.ektv.in/live/631/master.m3u8
 Dhoom Music (720p)	http 404	https://cdn-1.pishow.tv/live/1456/master.m3u8
 Discover Pakistan	http 400	http://103.86.135.164:9981/stream/channelid/2073419458?profile=pass&ticket=461AC76A96B0E3DC1FCFBFCF318709B61B2D3F5B
 Discover Pakistan	http 400	http://103.86.135.164:9981/stream/channelid/2089283490?profile=pass&ticket=BB7D99860884A453E7DEA789EDFB5114621FEDED
+Discovery Channel	ClientConnectorError	http://192.99.186.30/stream/68/index.m3u8
 Discovery Channel	ClientConnectorDNSError	https://lb.iptvnetwork.net/ls28/10015/playlist.m3u8
 Discovery Channel	http 404	http://37.49.224.5/stream/11/index.m3u8
-Discovery Family	http 404	https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
 Discovery History	http 404	http://37.49.224.5/stream/12/index.m3u8
 Discovery Science Europe	http 404	http://37.49.224.5/stream/9/index.m3u8
 Discovery Science Latin America	http 404	http://45.134.141.161:2200/ARG/Discovery_Science_HD/index.m3u8
 Discovery Turbo	http 404	http://37.49.224.5/stream/13/index.m3u8
-Discovery World	timeout	http://209.61.12.77:9000/play/a08v/index.m3u8
 Disney Channel	timeout	http://87.120.179.187:8000/play/a010
 Disney Channel	timeout	http://109.85.181.77:9981/stream/channelid/652495718?profile=pass
 Disney Channel	timeout	http://178.27.12.3:9981/stream/channelid/269948147?profile=pass
@@ -254,7 +249,7 @@ Disney International HD (1080p)	timeout	https://live.dinesh29.com.np/stream/jiot
 Disney Jr.	http 401	https://saran-live.ercdn.net/disneyjunior/index.m3u8
 Disney Junior	timeout	http://111.88.7.92:8000/play/a00o/index.m3u8
 Disney Junior	ClientConnectorDNSError	https://atlantida1.aquax1.cfd/disjr/usergendxvoq4rnd.m3u8
-Disney Junior	http 503	https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9
+Disney Junior	http 403	https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9
 Disney Junior (576p)	ClientConnectorError	http://103.167.255.18:8085/play/a0k7/index.m3u8
 Disney Junior (576p)	timeout	http://116.90.120.149:8000/play/a0b3/index.m3u8
 Documentary+	http 404	https://1d153317c8db4250b3789601274e2402.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-887-DOCUMENTARYINTERNATIONAL-DOCUMENTARYPLUS/mt/documentaryplus/887/hls/master/playlist.m3u8
@@ -262,7 +257,7 @@ Docurama	http 502	https://docurama-plex-ingest.cinedigm.com/playlist.m3u8
 Docurama	http 502	https://docurama-tcl.amagi.tv/playlist.m3u8
 Doraemon	ClientConnectorSSLError	https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8
 Drama Ⓢ	timeout	http://92.114.85.81:8000/play/a03z/index.m3u8
-DreamWorks Channel Asia	ClientConnectorDNSError	https://cdn12.178.indevs.in/163189/dreamworks
+DreamWorks Channel Asia	timeout	https://cdn12.178.indevs.in/163189/dreamworks
 DreamWorks Channel Asia	ClientConnectorError	http://nmk.ioapk.com:5050/4gtv-live017/index.m3u8
 DreamWorks Channel Latin America	http 403	https://barinaslive1.boldmss.com/DREAMWORKS/DREAMWORKS.isml/index.m3u8
 DreamWorks Channel Latin America	http 403	https://live.nxplay.com.br/DREAMWORKS/index.m3u8
@@ -314,6 +309,7 @@ FashionTV	http 404	https://fta.ektv.in/live/144/144_0.m3u8
 FashionTV	http 404	https://fta.ektv.in/live/332/master.m3u8
 FashionTV	http 404	https://mumt01.tangotv.in/O5aw8Zn3FASHIONTV/index.m3u8
 Fast1	http 404	https://mumt03.tangotv.in/Dsly5z3HFast1/index.m3u8
+Fast1	timeout	https://samitaorigin.tangotv.in/FAST1/SAMITAORIGIN/index.m3u8
 Film4 Ⓢ	timeout	http://92.114.85.81:8000/play/a029/index.m3u8
 Filmax	http 403	https://s3.ideationtec.live/Filmax/Filmax.m3u8
 Filmazia	timeout	http://103.250.28.74:8000/play/a02k/index.m3u8
@@ -333,6 +329,7 @@ FX	http 401	https://saran-live.ercdn.net/fx/index.m3u8
 FX	timeout	https://tvsen7.aynascope.net/fx/index.m3u8
 FX Latin America	http 403	https://barinaslive1.boldmss.com/FX/FX.isml/FX.m3u8
 Gagsnetwork	http 403	http://stream.mcquack.net/458/index.m3u8
+Gangaur TV	timeout	https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8
 Garshom TV	http 404	https://og2qd3aal7an-hls-live.5centscdn.com/garshomtv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
 Gazi TV	timeout	http://tvn1.chowdhury-shaheb.com/gazitv/index.m3u8
 GEM Bollywood	http 403	https://ca-rt.onetv.app/gembollywood/index-0.m3u8?token=onetv202
@@ -342,8 +339,6 @@ Gemini TV (1080p)	http 403	https://livestream10.sunnxt.com/DolbyVision/GeminiTV_
 Geo Super (1080p)	timeout	http://116.90.120.149:8000/play/a021/index.m3u8
 Geo Tez (576i)	http 404	https://jk3lz82elw79-hls-live.5centscdn.com/newgeonews/07811dc6c422334ce36a09ff5cd6fe71.sdp/playlist.m3u8
 Ghost Hunters	http 403	https://amg00353-amg00353c30-samsung-gb-8552.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-ghosthunterfetch-samsunggb/playlist.m3u8
-Giggle Mug	http 404	https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8
-Giggle Mug	http 404	https://tvsen6.aynaott.com/ytv/index.m3u8
 Goa365 (1080p)	ClientConnectorError	https://ktismaservers.in:3086/live/goa365live.m3u8
 God Stands Kids Club TV	empty body	https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8
 God Stands Kids Club TV	empty body	https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8
@@ -354,7 +349,6 @@ God Stands TV	empty body	https://online.godstands.tv:5443/WebRTCApp/streams/Engl
 Golden Eagle Cartoon	timeout	http://1.24.190.98:10080/hls/51/index.m3u8
 Golden Eagle Cartoon	timeout	http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8
 Golden Eagle Cartoon	timeout	http://223.110.241.149:6610/gitv/live1/G_JINYING/G_JINYING/1.m3u8
-Goldmines	http 404	https://tvsen6.aynaott.com/hKrngve2/index.m3u8
 Goldmines (576p)	http 404	https://cdn-2.pishow.tv/live/1459/master.m3u8
 Goldmines 2	http 403	https://mumt03.tangotv.in/Dsly5z3HGOLDMINES2/index.m3u8
 Goldmines Action	http 403	https://mumt03.tangotv.in/Dsly5z3HGOLDMINESACTION/index.m3u8
@@ -375,6 +369,7 @@ Hare Krsna TV	http 504	https://de3osy3rc63bo.cloudfront.net/v1/master/071c0467fc
 Hare Krsna TV	http 403	https://hktv.harekrsnatv.com/HKTV/HKWebApp/manifest.mpd
 HarPal Geo	http 404	https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
 Harvest TV	http 404	https://mumbai-edge.smartplaytv.in/HarvestTV/index.m3u8
+Harvest USA	http 404	https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8
 HBO	timeout	http://tvsen7.aynascope.net/hbo/index.m3u8
 HBO 2 Latin America	http 403	https://bantel-cdn1.iptvperu.tv:1936/Bantel_new/hbo2/chunks.m3u8
 HBO Asia	html/portal page	https://tinyurl.com/yn3d3rmd
@@ -397,8 +392,6 @@ History	timeout	http://45.177.114.114/HISTORY/index.m3u8
 History	ClientConnectorDNSError	https://lb.iptvnetwork.net/ls28/10022/playlist.m3u8
 History	timeout	https://streamer12.xploretv.si/__cl/cg:prod/__c/A1_SI_HISTORYHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
 History	ClientConnectorDNSError	https://lb.dstvmultimedia.com/HistoryChannel/index.m3u8
-History 2 Latin America	http 404	http://190.93.224.42/HISTORY-2/index.m3u8
-History Latin America	http 404	http://190.93.224.42/HISTORY/index.m3u8
 History Ukraine	timeout	http://dtv.vol.net.ua/History_HD/index.m3u8
 HMTV (720p)	http 404	https://cdn-1.pishow.tv/live/280/master.m3u8
 Hollywood	timeout	http://31.148.48.15/MGM_HD/index.m3u8
@@ -412,13 +405,14 @@ Hosanna TV	http 404	https://mumbai-edge.smartplaytv.in/HosannaTV/index.m3u8
 Hum News	http 400	http://103.86.135.164:9981/stream/channelid/2024790699?profile=pass&ticket=CAC87CD3CF8747A13FB03B91C9BE860F93CD615C
 IBC 24	http 403	https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8
 ICC plus	http 404	https://icchls.wns.live/hls/stream.m3u8
+Imai TV	http 429	https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8
 Imai TV	ClientConnectorSSLError	https://live20.bozztv.com/akamaissh101/ssh101/imaitv/playlist.m3u8
 India Daily Live (1080p)	ClientConnectorDNSError	https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/india-daily-24x7/index.m3u8
 India News	http 403	https://mumt03.tangotv.in/Dsly5z3HINDIANEWS/index.m3u8
 India News (1080p)	timeout	https://newsxott.in/hls/indianewsnational.m3u8
 India News Haryana (1080p)	timeout	https://newsxott.in/hls/indianewsharyana.m3u8
 India News Madhya Pradesh/Chhattisgarh (576p)	timeout	https://livetv.newsx.com/itv/itvnetwork7/playlist.m3u8
-India News Punjab/Himachal	http 404	https://mumt03.tangotv.in/Dsly5z3HINDIANEWSPBHPJ&K/index.m3u8
+India News Punjab/Himachal	http 403	https://mumt03.tangotv.in/Dsly5z3HINDIANEWSPBHPJ&K/index.m3u8
 India News Punjab/Himachal (1080p)	timeout	https://newsxott.in/hls/indianewspunjab.m3u8
 India News Rajasthan (576p)	timeout	https://livetv.newsx.com/itv/itvnetwork9/playlist.m3u8
 India News Rajasthan (576p) [Not 24/7]	timeout	http://103.140.254.2:3500/live/513.m3u8
@@ -429,8 +423,10 @@ Indo Oz TV (720p)	http 404	https://stream.e2is.in/hls/indoztv.m3u8
 INews	http 403	https://mumt03.tangotv.in/Dsly5z3HINEWS/index.m3u8
 INews (720p)	http 404	https://cdn-1.pishow.tv/live/411/master.m3u8
 Inside Crime	http 403	https://blaze-fast-inside-crime-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-fast-inside-crime-amagi/playlist.m3u8
+Investigation Discovery	ClientConnectorError	http://192.99.186.30/stream/81/index.m3u8
 Iron Chef	http 404	https://jmp2.uk/plu-6582f8dadfed030008e5a93d.m3u8
 Ishara TV (1080p)	http 404	https://epiconvh.akamaized.net/live/ishaara/master.m3u8
+Ishwar Bhakti TV	http 404	https://6n3yow8pl9ok-hls-live.5centscdn.com/ishwartvlive/tv.stream/playlist.m3u8
 ITV 1	timeout	http://45.14.84.37/itv1/index.m3u8
 ITV 1	timeout	http://92.114.85.81:8000/play/a00y/index.m3u8
 ITV 2	timeout	http://45.14.84.37/itv2/index.m3u8
@@ -471,11 +467,9 @@ Ketchup TV	http 502	https://d24p9tv2w5yorn.cloudfront.net/vod.m3u8
 Kevin Hart's LOL! Network	http 502	https://d1kt53vrikzr5o.cloudfront.net/v1/lol_lolnetwork_5/samsungheadend_us/latest/main/hls/playlist.m3u8
 Khushboo Bangla (720p)	http 404	https://cdn-4.pishow.tv/live/1473/master.m3u8
 KidOO	http 404	http://15.204.246.24:8080/KidooHD/index.m3u8
-Kids TV	http 503	http://origin5.mediacdn.ru/live/kidstv/index.m3u8
 Kids Zone	timeout	http://103.250.28.74:8000/play/a04m/index.m3u8
 Kohenoor News	timeout	http://103.250.28.74:8000/play/a00r/index.m3u8
 La Rosa de Guadalupe	http 404	https://app.viloud.tv/hls/channel/9c88161fe675b59d4b008c776f033960.m3u8
-Laff	timeout	https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
 Laff	timeout	http://tvsen7.aynascope.net/laff/index.m3u8
 Lahore Rang	timeout	http://103.250.28.74:8000/play/a01q/index.m3u8
 Law & Crime	ClientConnectorDNSError	https://ebd6ee5f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZ19MYXdhbmRDcmltZV9ITFM/playlist_scte.m3u8
@@ -485,12 +479,14 @@ Lifetime Asia	ClientConnectorError	http://nmk.ioapk.com:5050/4gtv-live029/index.
 Living India News (1080p)	ClientConnectorDNSError	https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/living-india-news/index.m3u8
 LTN Family	timeout	http://103.250.28.74:8000/play/a02j/index.m3u8
 Lucas & Friends	http 404	https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8
+M Nadu TV	http 404	https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8
 Maasranga TV	timeout	http://tvsen5.aynascope.net/maasrangatv/index.m3u8
 Madani Channel English	timeout	http://tvsen7.aynascope.net/MadaniTV/index.m3u8
 Maha Movie (576p)	http 404	https://cdn-6.pishow.tv/live/10007/master.m3u8
 Mahimai TV	http 400	https://mahimai.iptelevision.live/mahimaitv/video.m3u8
 Maiboli (720p)	http 400	https://sablive-ddpb.akamaized.net/maiboli/playlist.m3u8
 Malai Murasu TV (720p) [Not 24/7]	http 404	https://cdn-3.pishow.tv/live/1606/master.m3u8
+Malappuram Cable Vision	http 404	http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8
 Malar TV (720p) [Not 24/7]	http 404	https://cdn-3.pishow.tv/live/473/master.m3u8
 Manoranjan Grand (720p)	http 404	https://cdn-1.pishow.tv/live/1011/master.m3u8
 Manoranjan Movies	ServerDisconnectedError	http://163.61.226.31:9981/stream/channelid/509213855?profile=pass
@@ -500,17 +496,16 @@ Manoranjan TV (720p)	http 404	https://cdn-1.pishow.tv/live/1013/master.m3u8
 Masala TV	timeout	http://103.250.28.74:8000/play/a02x/index.m3u8
 Mashriq TV	http 404	https://cdn4.mjunoon.tv:8087/streamtest/108M/chunks.m3u8
 Mashriq TV	timeout	http://103.250.28.74:8000/play/a02s/index.m3u8
-Mastiii	http 404	https://tvsen3.aynaott.com/er7jmpVF/index.m3u8
+Mastiii	timeout	https://tvsen3.aynaott.com/er7jmpVF/index.m3u8
 Mastiii (1080p)	http 400	https://sablive-ddpb.akamaized.net/mastii/playlist.m3u8
 Max Middle East (1080p)	ClientConnectorDNSError	https://nxtlive.net/sliv/stream.php?id=94312380256&e=.m3u8
 Mazhavil Manorama HD (1080p)	http 404	https://cdn-7.pishow.tv/live/1129/master.m3u8
 MBC 1	http 404	https://tgn.bozztv.com/eshgtv-trn09/ga-mchannel1/index.m3u8
 MBC 3	http 404	https://tgn.bozztv.com/eshgtv-trn09/ga-mchannel3/index.m3u8
 MBC 4	http 404	https://tgn.bozztv.com/eshgtv-trn09/ga-mchannel4/index.m3u8
-MBC TV	http 404	https://mumbai-edge.smartplaytv.in/MBCTV/index.m3u8
+MBC TV	timeout	https://mumbai-edge.smartplaytv.in/MBCTV/index.m3u8
 Media One	http 403	https://livegeoroueu.akamaized.net/120723/smil:mediaone3.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 Media One (720p)	http 404	https://cdn-3.pishow.tv/live/1481/master.m3u8
-Mega Extreno HD	timeout	https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_extremo.flv
 Mehran TV	timeout	http://103.250.28.74:8000/play/a00m/index.m3u8
 Metro1 News	timeout	http://103.250.28.74:8000/play/a04u/index.m3u8
 Mh 1 Music (576p) [Not 24/7]	timeout	http://103.140.254.2:3500/live/742.m3u8
@@ -526,6 +521,7 @@ Mirror Now Ⓨ	html/portal page	https://www.youtube.com/@mirrornow/live
 MK Six (720p) [Not 24/7]	http 404	https://cdn-3.pishow.tv/live/1253/master.m3u8
 MK Tunes (720p) [Not 24/7]	http 404	https://cdn-3.pishow.tv/live/433/master.m3u8
 MK TV (720p) [Not 24/7]	http 404	https://cdn-3.pishow.tv/live/1482/master.m3u8
+MNTV Music (1080p)	http 404	https://mntv.livebox.co.in/musichls/live.m3u8
 Monara TV	http 404	https://jk3lz8xklw79-hls-live.5centscdn.com/lpl/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
 More TV Sci-fi	http 404	https://jmp2.uk/plu-645e00d5d3fdde000829463a.m3u8
 More4	ClientConnectorError	http://82.47.42.44/stream/402/index.m3u8
@@ -550,7 +546,6 @@ National Geographic Abu Dhabi	ClientConnectorDNSError	https://admdn2.cdn.mangomo
 National Geographic HD (1080p)	timeout	http://103.178.78.151:7505/play/a12o/index.m3u8
 National Geographic Latin America	http 403	https://barinaslive1.boldmss.com/NATGEO/NATGEO.isml/NATGEO.m3u8
 National Geographic Latin America	ClientConnectorError	http://45.173.231.22:8000/play/a05z/index.m3u8
-National Geographic Wild	http 404	http://92.114.85.87:8010/play/a005/index.m3u8
 National Geographic Wild	http 401	https://saran-live.ercdn.net/natgeowild/index.m3u8
 National Geographic Wild	timeout	http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8
 National Geographic Wild	timeout	http://46.32.176.50/natgeowild/index.m3u8
@@ -560,9 +555,10 @@ NDTV 24x7	ClientConnectorDNSError	https://ythls.armelin.one/channel/UCZFMm1mMw0F
 NDTV 24x7 Ⓨ	html/portal page	https://www.youtube.com/channel/UCZFMm1mMw0F81Z37aaEzTUA/live
 NDTV LANKA	http 404	https://g4wlkqqwl23a-hls-live.5centscdn.com/NDTVLANKA/1ff5fa54d14c3ff6c6bd3918bbb7db5d.sdp/playlist.m3u8
 Neo News	timeout	http://103.250.28.74:8000/play/a01p/index.m3u8
+Network Payyanur	http 404	https://live.skystream.in/live/networkpayyanur/index.m3u8
 News 1 India	http 404	https://tvsen6.aynaott.com/TaVfw58T/index.m3u8
 News 1st	http 403	https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8
-News 21 Bangla TV	ServerDisconnectedError	http://103.190.133.68:1935/news21live/live/playlist.m3u8
+News 21 Bangla TV	http 404	http://103.190.133.68:1935/news21live/live/playlist.m3u8
 News 24	http 404	https://vidcdn.vidgyor.com/news24-origin/liveabr/playlist.m3u8
 News Daily 24 (576p)	http 404	https://cdn-6.pishow.tv/live/10009/master.m3u8
 News India 24x7 (1080p)	ClientConnectorDNSError	https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/news-india-24x7/index.m3u8
@@ -573,7 +569,6 @@ News18 Kerala	http 451	https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MO
 News18 UP Uttarakhand Ⓨ	html/portal page	https://www.youtube.com/@News18UPUttarakhand/live
 News24 Ⓨ	html/portal page	https://www.youtube.com/@News24thinkfirst/live
 NewsX World	http 403	https://mumt03.tangotv.in/Dsly5z3HNEWSXWORLD/index.m3u8
-NFL Network	http 404	https://tvsen6.aynaott.com/nfl/index.m3u8
 Nick HD+ (1080p) [Not 24/7]	http 403	https://nonprod-sports-cohort.jiocinema.com/bpk-tv/JC_NickHD/JCHLS/index.m3u8
 Nick Jr.	http 403	http://94.130.48.67:8042/stream/111/index.m3u8
 Nick Jr.	timeout	http://5.175.174.49:1234/stream/maxtvhr/nickjrhr/master.m3u8
@@ -639,13 +634,11 @@ Prime9 News	http 404	https://stream.ottlive.co.in/prime9news/index.m3u8
 Prime9 News	http 504	https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/25259c4f-6592-4611-b1cd-8955943617c6/index.m3u8
 PTC Chakde (720p)	http 404	https://cdn-1.pishow.tv/live/449/master.m3u8
 PTC Dhol (720p)	ClientConnectorDNSError	https://streaming.ptcplay.com/ptcdholtvINOne/smil:Live.smil/playlist.m3u8
-PTC News	http 404	https://mumt06.tangotv.in/qYyB8fXVPTCNEWS/index.m3u8
-PTC News	http 404	https://streams.tangotv.in/PTCNEWS/ORIGIN/index.m3u8
 PTC News (576p)	http 404	https://cdn-4.pishow.tv/live/1502/master.m3u8
 PTV News	timeout	http://103.250.28.74:8000/play/a017/index.m3u8
 PTV Sports	timeout	http://103.250.28.74:8000/play/a019/index.m3u8
 PTV Sports	timeout	https://tvsen7.aynascope.net/Sports1/index.m3u8
-Public Music	http 404	https://mumbai-edge.smartplaytv.in/publicmusickannada/index.m3u8
+Public Music	timeout	https://mumbai-edge.smartplaytv.in/publicmusickannada/index.m3u8
 Public Music (720p) [Not 24/7]	http 404	https://cdn-3.pishow.tv/live/441/master.m3u8
 Public News	timeout	http://103.250.28.74:8000/play/a04g/index.m3u8
 Public TV (720p)	http 404	https://cdn-3.pishow.tv/live/439/master.m3u8
@@ -695,6 +688,7 @@ Rupashi Bangla TV	http 404	https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yM
 Rupasi Bangla (720p)	http 404	https://cdn-4.pishow.tv/live/1039/master.m3u8
 Saam TV	http 404	https://cdn-3.pishow.tv/live/437/master.m3u8
 SAB TV	timeout	https://ml-pull-dvc-myco.io:2096/SAB_ENTERTAINMENT/tracks-v1a1/mono.ts.m3u8
+Sadhna Plus News	http 404	https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhananewstv/live.stream/playlist.m3u8
 Sadhna Plus News	http 403	https://mumt03.tangotv.in/Dsly5z3HSADHNAPLUSNEWS/index.m3u8
 Sahana News	http 403	https://mumt03.tangotv.in/Dsly5z3HSAHANANEWS/index.m3u8
 Sai TV	http 403	https://mumt03.tangotv.in/Dsly5z3HSAITV/index.m3u8
@@ -707,6 +701,7 @@ Sansad TV 1 (1080p) [Not 24/7]	timeout	https://hls.media.nic.in/hls/live/lstv/ls
 Sansad TV 2 (1080p) [Not 24/7]	timeout	https://hls.media.nic.in/hls/live/rstv/rstv.m3u8
 Santvani Channel (576p)	http 404	https://cdn-2.pishow.tv/live/475/master.m3u8
 SBS World Movies Ⓖ	http 403	https://i.mjh.nz/.r/sbs-4syd.m3u8
+SciFi	ClientConnectorError	http://192.99.186.30/stream/250/index.m3u8
 See TV (576p)	timeout	http://116.90.120.149:8000/play/a01l/index.m3u8
 Shaheedan Live	http 404	https://mumt06.tangotv.in/qYyB8fXVSHAHEEDDANLIVE/index.m3u8
 Shaheedan Shahib	http 404	https://mumt03.tangotv.in/Dsly5z3HSHAHEEDBABADEEPSINGH/index.m3u8
@@ -753,6 +748,7 @@ Sky Sport News	http 403	http://94.130.48.67:8042/stream/49/index.m3u8
 Sky Sport Select	http 404	http://37.49.224.5/stream/53/index.m3u8
 Sky Sport Tennis	http 403	http://94.130.48.67:8042/stream/55/index.m3u8
 Sky Sport Top Event	http 403	http://94.130.48.67:8042/stream/50/index.m3u8
+Sky Sports 1	http 403	http://45.228.234.9:8000/play/a06b/index.m3u8
 Sky Sports 2	ClientConnectorError	http://200.115.120.1:8000/play/ca82266/index.m3u8
 Sky Sports F1	http 404	https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8
 Sky Sports News	http 404	https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8
@@ -866,8 +862,7 @@ Talent TV	empty manifest	http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.
 Talkin Live Classics TV	http 404	https://2-fss-1.streamhoster.com/pl_122/206338-3120682-1/playlist.m3u8
 Talking Pictures TV	http 403	http://92.114.85.72:8000/play/a0la
 Talking Pictures TV Ⓢ	timeout	http://92.114.85.79:8000/play/a0bt
-Tarang TV	http 404	https://mumbai-edge.smartplaytv.in/tarang/index.m3u8
-TeenNick	ClientConnectorError	http://92.114.85.87:8010/play/a009/index.m3u8
+Tarang TV	timeout	https://mumbai-edge.smartplaytv.in/tarang/index.m3u8
 TeenNick	timeout	http://tvsen7.aynascope.net/teennick/index.m3u8
 Tehzeeb TV (720p)	http 404	https://cdn-4.pishow.tv/live/239/master.m3u8
 Teletubbies	http 404	https://jmp2.uk/plu-64e50055286f6b000838c067.m3u8
@@ -913,6 +908,7 @@ TV Today	timeout	http://103.250.28.74:8000/play/a06e/index.m3u8
 TV Today Janakpur	http 530	https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8
 TV84 (480p)	timeout	https://cdn20.liveonlineservices.com/hls/tv84.m3u8
 TVOKids	http 400	https://bcovlive-a.akamaihd.net/rf86f817779524249abf842af6d16f55f/us-east-1/15364602001/playlist.m3u8
+TVS Comedy Network	http 404	https://rpn.bozztv.com/gusa/gusa-tvscomedy/index.m3u8
 TVS Film Noir Network	html/portal page	https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
 Tweede Kamer: Thorbeckezaal	ClientConnectorDNSError	https://livestream.tweedekamer.nl/live/thorbeckezaal/index.m3u8?hd=1&sourcetimestamps=1&subtitles=live
 U&Alibi	http 403	http://92.114.85.72:8000/play/a0bi
@@ -942,6 +938,7 @@ Viasat History	timeout	https://nord.ayakkabiparti.lol/viasathistory/index.m3u8
 Viasat Nature	timeout	http://193.33.39.108:9000/play/a05r
 Viasat Nature	ClientConnectorDNSError	https://lb.dstvmultimedia.com/ViasatNature/index.m3u8
 Video Star Tv Sicilia	http 404	https://stream9.xdevel.com/video0s976556-1321/stream/playlist.m3u8
+Vii MEDIA	timeout	https://viimediacdn.wiseplayout.com/viimedia/master.m3u8
 Vijay Super HD (1080p)	timeout	https://live.dinesh29.com.np/stream/jiotvplus/vijaysuperhd/master.m3u8
 Vijay Takkar	html/portal page	https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd
 Vijay Takkar (576p)	timeout	https://live.dinesh29.com.np/stream/jiotvplus/vijaytakkar/master.m3u8
@@ -959,7 +956,6 @@ VTU	ClientConnectorDNSError	https://lbgo.bozztv.com/ssh101/ssh101/afghantheatret
 W Ⓢ	timeout	http://92.114.85.81:8000/play/a03x/index.m3u8
 Warner Channel	http 404	http://15.204.246.24:8080/WarnerChannelHD/index.m3u8
 Waseb TV	timeout	http://103.250.28.74:8000/play/a04k/index.m3u8
-Willow	http 404	https://tvsen5.aynaott.com/willowhd/index.m3u8
 Willow	http 403	https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 Willow	timeout	http://tvsen5.aynascope.net/willowhd/index.m3u8
 Win TV	http 404	https://mumbai-edge.smartplaytv.in/WINTV/index.m3u8
