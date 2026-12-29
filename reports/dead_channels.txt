@@ -1,4 +1,4 @@
-# 2026-12-29T09:12:44+00:00 - 1406 dead streams
+# 2026-12-29T21:07:51+00:00 - 1331 dead streams
 
 &flix (1080p)	ClientConnectorDNSError	https://playyonogames.in/z5/stream.m3u8?id=0-9-channel_2105335046
 &flix (480p)	timeout	https://edge3-moblive.yuppcdn.net/drm/smil:nflixdrm.smil/index.m3u8
@@ -10,8 +10,6 @@
 10 TV (720p)	http 404	https://cdn-1.pishow.tv/live/391/master.m3u8
 22Scope News (1080p)	http 404	https://thelegitpro.in/HDlive/22scope/index.fmp4.m3u8
 24 News	http 403	https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8
-48 Hours	http 429	https://jmp2.uk/plu-6176f39e709f160007ec61c3.m3u8
-48 Hours	http 429	https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8
 5 Cops	http 429	https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8
 50 Cent Action	http 429	https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
 6 TV Telugu (720p)	http 404	https://cdn-1.pishow.tv/live/232/master.m3u8
@@ -41,7 +39,6 @@ Aamar Bangla (720p)	http 404	https://live-stream.utkalbongo.com/utkalbongo/strea
 Aathavan TV	html/portal page	https://yuppmumfta1.vgcdn.net/211125/athvantv/manifest.mpd
 ABN Andhra Jyoti	http 404	https://mumbai-edge.smartplaytv.in/ABNAJ/index.m3u8
 ABN Andhra Jyoti (720p)	http 404	https://cdn-1.pishow.tv/live/407/master.m3u8
-ABN News	http 404	https://vodzong.mjunoon.tv:8087/streamtest/ABN-161/playlist.m3u8
 ABN News (1080p)	timeout	http://116.90.120.149:8000/play/a01r/index.m3u8
 ABP Asmita	http 403	https://mumt07.tangotv.in/zHjX9OFlABPASMITA/index.m3u8
 ABP Sanjha (720p)	ClientConnectorDNSError	https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/abp-sanjha/master.m3u8
@@ -68,8 +65,9 @@ Anand TV (1080p)	ClientConnectorDNSError	https://d35j504z0x2vu2.cloudfront.net/v
 Anand Wari TV	http 403	https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8
 Ananda TV	http 404	https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
 Ananda TV	timeout	http://103.99.249.139/anandatv/index.m3u8
+Andromeda	http 429	https://jmp2.uk/plu-60802d37ee238e0007c94e64.m3u8
+Andromeda	http 429	https://jmp2.uk/plu-5e8db96bccae160007c71eec.m3u8
 Andy Haryana	http 403	https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8
-Aneflix Live	ClientOSError	https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
 Anger Management Channel	http 429	https://jmp2.uk/plu-65cf8bdaa25d5e00081e1e5d.m3u8
 Animal Planet Latin America	ClientConnectorError	http://200.50.155.180:8010/play/animal/index.m3u8
 Anime x HIDIVE	http 429	https://jmp2.uk/plu-6793eaa4bc03978b9bc63db1.m3u8
@@ -82,6 +80,9 @@ Aradana TV (576p)	http 404	https://cdn-1.pishow.tv/live/961/master.m3u8
 Archivos Forenses	http 429	https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8
 ARY Musik	http 403	https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8
 ARY News	http 403	https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8
+AS3 Sport TV	timeout	https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+Asharq Discovery	http 404	https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
+Asharq Documentary	http 404	https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
 Asia TV	ClientConnectorDNSError	https://stream.asiatvnet.com/1/live/master.m3u8
 Asianet Cinema	http 401	https://b-tr1.planetcast.in/asianet/master.m3u8
 Asianet HD (1080p)	timeout	https://live.dinesh29.com.np/stream/jiotvplus/asianethd/master.m3u8
@@ -93,19 +94,16 @@ Asianet Plus (1080p)	http 404	http://217.20.112.199/asianet/index.m3u8
 Asianet Suvarna News Ⓨ	html/portal page	https://www.youtube.com/@AsianetSuvarnaNews/live
 ATN Bangla	http 404	https://tvsen5.aynaott.com/atnbangla/index.m3u8
 ATN Music	http 404	https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
-aurLife HD	http 404	http://124.109.47.101/hls/stream1.m3u8
+aurLife HD	timeout	http://124.109.47.101/hls/stream1.m3u8
 Avatar	http 429	https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
 Avatar	http 429	https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8
 Avatar: A lenda de Aang	http 429	https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8
 Avatar: La Leyenda de Aang	http 429	https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8
 Awaaz India TV (720p)	html/portal page	https://awaazindia.livebox.co.in/AwaazIndaTVdash/Live.mpd
 Awakening TV	http 403	https://mumt03.tangotv.in/Dsly5z3HAWAKENINGTV/index.m3u8
-AXN Black	timeout	http://85.14.32.26:8800/udp/239.100.10.17:5000
-AXN Black	timeout	http://141.94.193.53/axn_black/index.m3u8
-AXN White	timeout	http://85.14.32.26:8800/udp/239.100.10.18:5000
 Ayush TV	http 403	https://mumt07.tangotv.in/zHjX9OFlAYUSHTV/index.m3u8
 B4U Bhojpuri	http 403	https://b4u-bhojpuri.cdn.runn.tv/master.m3u8
-B4U Bhojpuri (1080p)	timeout	https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
+B4U Bhojpuri (1080p)	http 504	https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
 B4U Hitz (576p)	ClientConnectorError	http://103.167.255.18:8085/play/a0he/index.m3u8
 B4U Kadak (1080p) [Not 24/7]	http 504	https://cdnb4u.wiseplayout.com/B4U_Kadak/master.m3u8
 B4U Movies	timeout	https://mumt02.tangotv.in/B4UMOVIES/index.m3u8
@@ -124,43 +122,30 @@ Barbie & Friends	http 429	https://jmp2.uk/plu-686cfdf894a028da3aac4252.m3u8
 Battlestar Galactica	http 429	https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8
 BBC Doctor Who	ClientConnectorDNSError	https://bbceu-doctorwho-1-it.samsung.wurl.tv/playlist.m3u8
 BBC Drama	http 429	https://jmp2.uk/plu-60d35a74c63c3c0008df6a90.m3u8
-BBC Four	http 403	https://vs-cmaf-pushb-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_four_hd/iptv_hd_abr_v1.mpd
-BBC One	http 403	https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_channel_islands/pc_hd_abr_v2.mpd
-BBC One	http 403	https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east/pc_hd_abr_v2.mpd
-BBC One	http 403	https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_midlands/pc_hd_abr_v2.mpd
 BBC Three	http 403	https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/iptv_hd_abr_v1.mpd
 BBC Three	http 403	https://vs-cmaf-pushb-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_three_hd/iptv_hd_abr_v1.mpd
-BBC Two	http 403	https://vs-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/iptv_hd_abr_v1.mpd
 Benin TV Junior	http 403	https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
 Benin TV Junior	http 403	https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
 Best of Dr Phil	http 429	https://jmp2.uk/plu-666815f24b9fb400083f7e31.m3u8
-Best of Dr Phil	http 429	https://jmp2.uk/plu-65a7b01907e03a0008913e8f.m3u8
 Best of The Drew Barrymore Show	http 429	https://jmp2.uk/plu-6310cbee5a8ad300070fdb7c.m3u8
-BET Cinema	http 429	https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8
 BET Classics Pluto TV	http 429	https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8
 BET Comedy Movies	http 429	https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8
-BET Pluto TV	http 429	https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8
-BET Pluto TV	http 429	https://jmp2.uk/plu-5ca670f6593a5d78f0e85aed.m3u8
 BET Throwbacks	http 429	https://jmp2.uk/plu-61326275b3c86a00078e4833.m3u8
 BET Visionaries	http 429	https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8
 Beverly Hillbillies	http 429	https://jmp2.uk/plu-5f7796e470510900070d4e3d.m3u8
 Beverly Hills 90210	http 429	https://jmp2.uk/plu-5f4d83e0a382c00007bc02e7.m3u8
-Beyblade	http 429	https://jmp2.uk/plu-633dc392e0282400071b0d39.m3u8
 Beyond Belief: Fact or Fiction	http 429	https://jmp2.uk/plu-611f85396abc84000738417b.m3u8
-Beyond History	http 429	https://jmp2.uk/plu-62fb9844db5a4a0007ebc2a3.m3u8
-Beyond the Gates	http 429	https://jmp2.uk/plu-687ff00ff6bc08130f16ab81.m3u8
 Bhagyam TV	http 404	https://bhagyam.iptv.pics/bhagyam/index.m3u8
 Bhakthi TV (720p)	http 404	https://cdn-1.pishow.tv/live/397/master.m3u8
-Bhakti Play	http 504	https://cc-pisq3rszc5kpz.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-pisq3rszc5kpz/OTM/OTM_BhaktiFlix-SCTE_SAMSUNG/playlist.m3u8
 Bhakti Play	http 404	https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8
 Bharat Samachar	http 403	https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8
+Bharat Samachar	http 404	https://tvsen3.aynaott.com/m94BZDYb/index.m3u8
 Big Brother	http 429	https://jmp2.uk/plu-6661f11a41af6400080e90d8.m3u8
 BIG TV (720p)	http 404	https://cdn-1.pishow.tv/live/1059/master.m3u8
 Black Family Sitcoms	http 429	https://jmp2.uk/plu-686d61503484d6073283059d.m3u8
 Black Ink Crew	http 429	https://jmp2.uk/plu-5d51e2bceca5b4b2c0e06c50.m3u8
 Blaze	http 403	https://live-blaze-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-live-broadcast-scte/index.m3u8
 Blessing TV Tamil (720p)	http 404	https://stream.blessingtv.tv:1443/blessingtv-tamillive/mystream_720p/playlist.m3u8
-Blue Bloods	http 429	https://jmp2.uk/plu-61b3b8c645b45d0007a9bb8d.m3u8
 Bob Esponja Calca Quadrada	http 429	https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
 Bob Esponja Pantalones Cuadrados	http 429	https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
 Bob l'eponge	http 429	https://jmp2.uk/plu-66588931a3865300085ca800.m3u8
@@ -204,9 +189,7 @@ CCTV Kunnamkulam	http 404	https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream
 CCV	http 404	https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8
 Challenge Ⓢ	ClientConnectorError	http://92.114.85.80:8000/play/a03s
 Channel 200	http 403	https://d1jlnqid3sfc6m.cloudfront.net/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
-Channel 4	timeout	http://92.114.85.77:8000/play/a0b9
 Channel S	http 404	https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
-Channel S	http 404	https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8
 Channel WIN (720p)	http 404	https://cdn-4.pishow.tv/live/229/master.m3u8
 Chaos City	http 429	https://jmp2.uk/plu-60afbad343e3840007164348.m3u8
 Cheers	http 429	https://jmp2.uk/plu-611e7f224676bf00076a4d8d.m3u8
@@ -223,13 +206,15 @@ Cine Familiar	http 403	http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar
 Cine Hispano	http 403	http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8
 Cine Premiere	http 429	https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8
 Cine Premium	http 403	http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinepremium.stream/playlist.m3u8
-Cine Terror	http 429	https://jmp2.uk/plu-5dcddf1ed95e740009fef7ab.m3u8
+Cine Terror	http 429	https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
+Cine Terror	http 429	https://jmp2.uk/plu-5d8d180092e97a5e107638d3.m3u8
 Cinemax Asia	html/portal page	https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
 Cinemax Asia	html/portal page	https://tinyurl.com/44efw2rx
 Cinemax Asia	empty body	http://antm.dynu.net:14285/rtp/232.84.1.20:8094
 City 41	timeout	http://163.61.227.29:8000/play/a02r/index.m3u8
+City Channel HD	http 404	https://live.skystream.in/live/citytv2924/index.m3u8
+Classic Movie Westerns	http 429	https://jmp2.uk/plu-61f33318210549000806a530.m3u8
 Classic TV Crime Drama	http 429	https://jmp2.uk/plu-61325c4f982acd000723287e.m3u8
-Classic TV Drama	http 429	https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8
 Classic TV: Families	http 429	https://jmp2.uk/plu-62e91af00c43540007f2bb43.m3u8
 Classic TV: Families	http 429	https://jmp2.uk/plu-61325d18f5166c00081b84e0.m3u8
 CNBC TV18 (1080p)	ClientConnectorDNSError	https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/cnbc-tv18/master.m3u8
@@ -246,18 +231,16 @@ Colors Cineplex Superhits (576p)	http 403	https://nonprod-sports-cohort.jiocinem
 Colors Cineplex Superhits (576p)	timeout	http://163.61.227.29:8000/play/a04c/index.m3u8
 Colors HD (1080p)	ClientConnectorError	http://103.167.255.18:8085/play/a0kf/index.m3u8
 Colors Rishtey Asia (1080p) [Not 24/7]	timeout	http://103.140.254.2:3500/live/279.m3u8
+Comedy Central	http 429	https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8
+Comedy Central Animation	http 429	https://jmp2.uk/plu-64f8a949f5b5e4000862467c.m3u8
 Comedy Central en Espanol	http 429	https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8
 Comedy Central Pluto TV	http 429	https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8
-Comedy Central Pluto TV	http 429	https://jmp2.uk/plu-5ffcc21a432945000762d06b.m3u8
-Comedy Central Pluto TV	http 429	https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8
-Comedy Central South Park	http 429	https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
 Comedy Central South Park	http 429	https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
 Cops	http 429	https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8
 Cops	http 429	https://jmp2.uk/plu-6554bd45aa9ffb00088e5589.m3u8
 Cops	http 429	https://jmp2.uk/plu-6419ab7c9189ce000865a469.m3u8
 Crime 360	http 429	https://jmp2.uk/plu-657880c46e4f6a00087404d0.m3u8
-Crunchyroll	http 429	https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
-CS History	timeout	https://sktv.mxnticek.eu/new/stream.php?ch=CS%20History
+CS History	http 404	https://sktv.mxnticek.eu/new/stream.php?ch=CS%20History
 CSI	http 429	https://jmp2.uk/plu-6525419dc52b3600083db9c3.m3u8
 CSI	http 429	https://jmp2.uk/plu-5efbd29e4aa26700076c0d06.m3u8
 CSI en espanol	http 429	https://jmp2.uk/plu-604928d54a4f730007ff76bc.m3u8
@@ -276,18 +259,14 @@ CVR English (720p)	http 404	https://cdn-2.pishow.tv/live/425/master.m3u8
 Da Vinci Asia	timeout	https://vmttv.dpdns.org/tv360?id=davinci-hd
 Da Vinci Asia	http 502	https://freem3u.xyz/api/live/play.m3u8?vid=214
 Dangal 2	http 403	https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8
-Daria	http 429	https://jmp2.uk/plu-62d0895ebe7a970008785244.m3u8
 Dateline 24/7	ClientConnectorDNSError	https://dz59iptwz5rxs.cloudfront.net/live/master.m3u8
-Dating Disasters	http 429	https://jmp2.uk/plu-651f239d9c7aeb0008286823.m3u8
 Dave Ⓢ	timeout	http://92.114.85.81:8000/play/a044/index.m3u8
 DAZN Combat	http 429	https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 DAZN Darts x Pluto TV	http 429	https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
 DAZN Heldinnen x Pluto TV	http 429	https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
 DAZN Ringside	http 429	https://jmp2.uk/plu-65b14aae0cb1a100087a216e.m3u8
 DAZN Ringside	http 429	https://jmp2.uk/plu-649b6898f2ec0000081a9460.m3u8
-DAZN TV	http 429	https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8
 DBC News	timeout	http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8
-DCC: Making the Team	http 429	https://jmp2.uk/plu-5d40855b3fb0855028c99b6f.m3u8
 DD Arun Prabha	http 404	https://fta.ektv.in/live/203/master.m3u8
 DD Bharati (720p)	http 404	https://cdn-1.pishow.tv/live/10/master.m3u8
 DD Bihar (720p)	http 404	https://cdn-4.pishow.tv/live/35/master.m3u8
@@ -303,12 +282,10 @@ DD Sports (720p)	http 404	https://cdn-6.pishow.tv/live/13/master.m3u8
 DD Urdu (720p)	http 404	https://cdn-4.pishow.tv/live/8/master.m3u8
 DD Uttar Pradesh (720p)	http 404	https://cdn-1.pishow.tv/live/36/master.m3u8
 DD Uttarakhand (720p)	http 404	https://cdn-1.pishow.tv/live/17/master.m3u8
-Deadly Women	http 429	https://jmp2.uk/plu-5ca1df0d50be2571e393ad31.m3u8
 Degrassi	http 429	https://jmp2.uk/plu-62bdaf3470f09a000714a2f6.m3u8
 Degrassi	http 429	https://jmp2.uk/plu-611e71322f5f180007001dde.m3u8
 Detective Conan	http 429	https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
 Detective Conan	http 429	https://jmp2.uk/plu-629a066860ef810008267b70.m3u8
-Detetives Medicos	http 429	https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8
 Dhamaal (576p)	http 404	https://cdn-1.pishow.tv/live/1291/master.m3u8
 Dhamaka Movies B4U (576p)	http 404	https://cdn-1.pishow.tv/live/235/master.m3u8
 Dharsan TV	http 403	https://cable91tataplay.akamaized.net/live/dharshantv/index.m3u8
@@ -318,6 +295,7 @@ Diff'rent Strokes Arnold	http 429	https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m
 Digimon Adventure	http 429	https://jmp2.uk/plu-617bae1d69bca3000729561e.m3u8
 Discovery Asia Taiwan	timeout	http://125.227.210.55:1004/VideoInput/play.ts
 Discovery Family	http 404	https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
+Discovery Turbo Latin America	http 404	http://38.134.250.110:8000/play/a01y/index.m3u8
 Discovery Turbo TV	http 429	https://jmp2.uk/plu-6400f731d200410008f9b339.m3u8
 Discovery World	timeout	http://209.61.12.77:9000/play/a08v/index.m3u8
 Disney Channel	timeout	http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
@@ -326,26 +304,27 @@ Disney Channel	timeout	http://zntx.dyndns.org:8085/hls/disney.m3u8
 Disney Channel	http 403	https://galandriel1.thobias11.cfd/dysnee/usergendx0k2rnd.m3u8
 Disney Channel (576p)	ClientConnectorError	http://103.167.255.18:8085/play/a0kq/index.m3u8
 Disney Channel (576p) [Not 24/7]	timeout	http://116.90.120.149:8000/play/a0bx/index.m3u8
-Disney Channel EMEA	http 404	http://5.57.74.130/Disney/index.m3u8
+Disney Channel EMEA	timeout	http://5.57.74.130/Disney/index.m3u8
 Disney Channel Japan	ClientConnectorDNSError	http://redlabmcdn.s.llnwi.net/nv02/bs13hd/index.m3u8
 Disney International HD (1080p)	timeout	https://live.dinesh29.com.np/stream/jiotvplus/disneyinternationalhd/master.m3u8
 Disney Jr.	http 401	https://saran-live.ercdn.net/disneyjunior/index.m3u8
+Disney Junior	timeout	http://111.88.7.92:8000/play/a00o/index.m3u8
 Disney Junior	ClientConnectorDNSError	https://atlantida1.aquax1.cfd/disjr/usergendxvoq4rnd.m3u8
 Disney Junior (576p)	ClientConnectorError	http://103.167.255.18:8085/play/a0k7/index.m3u8
 Disney Junior (576p)	timeout	http://116.90.120.149:8000/play/a0b3/index.m3u8
 Divya Bhajan	http 429	https://jmp2.uk/stvp-IN1600002IQ
 Doc Martin	http 429	https://jmp2.uk/plu-62e922f6675f71000736db3b.m3u8
 Dora TV	http 429	https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8
-Dossiers FBI	http 429	https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8
 Dragon Ball	http 429	https://jmp2.uk/plu-685a996c7c4f2ad40cb4f276.m3u8
 Dragon Ball Z	http 429	https://jmp2.uk/plu-68e8fd7c3ede4398bc69af93.m3u8
 Drama Ⓢ	timeout	http://92.114.85.81:8000/play/a03z/index.m3u8
-DreamWorks Channel Asia	timeout	https://cdn12.178.indevs.in/163189/dreamworks
+DreamWorks Channel Asia	http 502	https://cdn12.178.indevs.in/163189/dreamworks
 DreamWorks Channel Latin America	http 403	https://cdn-5.nxplay.com.br/DREAMWORKS/index.m3u8
 Drybar Comedy	ClientConnectorDNSError	https://drybar-drybarcomedy-1-ca.samsung.wurl.com/manifest/playlist.m3u8
 Duronto TV	http 404	https://box.bbaria.net/DurontoTV/index.m3u8
 Duronto TV	timeout	https://rangdhonulive.samiulislamabhi.workers.dev/duRANTo/tracks-v1a1/mono.ts.m3u8
 Duronto TV	http 404	https://tvsen6.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.m3u8
+Dynasty	http 429	https://jmp2.uk/plu-64d1606b4c5ed80008e3b8b9.m3u8
 E 24	ClientConnectorDNSError	https://live-e24.dailyhunt.in/eternowsa/live/amlst:E24_,b256,b512,b1024,b1824,.smil/playlist.m3u8
 E! Latin America	http 403	http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8
 E4 Extra Ⓢ	timeout	http://92.114.85.81:8000/play/a03r/index.m3u8
@@ -391,6 +370,8 @@ Farscape	http 429	https://jmp2.uk/plu-699c1c633d27d6da460bbcae.m3u8
 FashionTV	http 404	https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8
 Fast1	http 404	https://mumt03.tangotv.in/Dsly5z3HFast1/index.m3u8
 FBI Files	http 429	https://jmp2.uk/plu-62bdaa32a1b2fd00076693e8.m3u8
+FBI Files	http 429	https://jmp2.uk/plu-61814659533163000748aa04.m3u8
+FBI Files	http 429	https://jmp2.uk/plu-61815067b9802500076e16e0.m3u8
 Feel Good Drama	http 429	https://jmp2.uk/plu-65775af3b3801200084a3aa4.m3u8
 Film4 Ⓖ	timeout	http://141.94.193.53:80/Film4_HD/index.m3u8
 Film4 Ⓢ	timeout	http://92.114.85.81:8000/play/a029/index.m3u8
@@ -416,6 +397,7 @@ Fun Roads	ClientConnectorSSLError	https://www.funroads-hls1.com/funroads.m3u8
 Funny AF	http 429	https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8
 FX	http 401	https://saran-live.ercdn.net/fx/index.m3u8
 FX 1	timeout	https://fxtvhls.wns.live/hls/stream.m3u8
+Game Show Central	http 429	https://jmp2.uk/plu-5e54187aae660e00093561d6.m3u8
 Garfield and Friends	http 429	https://jmp2.uk/plu-677f927554f43dad4b3258aa.m3u8
 Garfield and Friends	http 429	https://jmp2.uk/plu-60faf9ddfcc1f200070a5932.m3u8
 Gazi TV	timeout	http://tvn1.chowdhury-shaheb.com/gazitv/index.m3u8
@@ -455,8 +437,6 @@ Guarantee News	http 403	https://mumt03.tangotv.in/Dsly5z3HGAURANTEENEWS/index.m3
 Gubbare (1080p)	http 404	https://epiconvh.akamaized.net/live/gubbare/master.m3u8
 Gulli Girl	http 404	https://live-3.otcnet.ru/GulliGirl/index.m3u8
 Gyandarshan (720p)	http 404	https://cdn-6.pishow.tv/live/14/master.m3u8
-Happy Days	http 429	https://jmp2.uk/plu-62e917b5e354cf0007b97a67.m3u8
-Happy Days	http 429	https://jmp2.uk/plu-5f7794162a4559000781fc12.m3u8
 Hare Krsna TV	http 504	https://de3osy3rc63bo.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hktv/HKTV/HKWebApp/playlist.m3u8
 Hare Krsna TV	http 403	https://hktv.harekrsnatv.com/HKTV/HKWebApp/manifest.mpd
 HarPal Geo	http 404	https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
@@ -472,43 +452,39 @@ Helene et les garcons	http 429	https://jmp2.uk/plu-604f8de01b479400078fb1e7.m3u8
 Hell's Kitchen	http 403	https://amg00654-itvstudios-hellskitchennl-samsungnl-kvxhp.amagi.tv/playlist/amg00654-itvstudios-hellskitchennl-samsungnl/playlist.m3u8
 Hell's Kitchen	http 403	https://amg00654-itvstudios-hellskitchen-samsungse-9n806.amagi.tv/playlist/amg00654-itvstudios-hellskitchen-samsungse/playlist.m3u8
 Hercules: The Legendary Journeys	http 429	https://jmp2.uk/plu-68e38aaf8082ad3760def7bc.m3u8
+Hey Arnold!	http 429	https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8
 Hi Dost!	http 403	https://mumt03.tangotv.in/Dsly5z3HHIDOST/index.m3u8
 Hi Dost! (720p)	http 404	https://cdn-1.pishow.tv/live/224/master.m3u8
+Highway to Heaven	http 429	https://jmp2.uk/plu-68bff9a63efb41cd97562e46.m3u8
+Highway to Heaven	http 429	https://jmp2.uk/plu-68c014ee337652ee75dab43b.m3u8
+Highway to Heaven	http 429	https://jmp2.uk/plu-68c015dc6523408b14f54dee.m3u8
 Hindi Hits	http 404	https://mumt01.tangotv.in/O5aw8Zn3HINDIHITS/index.m3u8
 Hindi Khabar (576p)	http 404	https://cdn-2.pishow.tv/live/1041/master.m3u8
 Hindu Dharmam (576p)	http 404	https://cdn-1.pishow.tv/live/959/master.m3u8
 Hiru TV	http 403	https://str001.peotv.lk/ndrm/live/hiru/stream_0/index.m3u8
 History	timeout	http://45.177.114.114/HISTORY/index.m3u8
 History	timeout	https://streamer12.xploretv.si/__cl/cg:prod/__c/A1_SI_HISTORYHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
-History & Warfare	http 429	https://jmp2.uk/plu-69dd5d7bfcb9bf5e3063cb16.m3u8
 History (Poland) (576i) Ⓢ	timeout	http://92.114.85.87:8015/play/a00c/index.m3u8
 History 2 Latin America	html/portal page	http://181.225.190.242:8000/play/a023
-History Hunters	http 429	https://jmp2.uk/plu-65819fc1b9adc4000813f37d.m3u8
-History Latin America	http 404	http://15.204.246.24:8080/HistoryHD/index.m3u8
 History Ukraine	timeout	http://dtv.vol.net.ua/History_HD/index.m3u8
-HMTV	http 404	https://mumbai-edge.smartplaytv.in/HMTV/index.m3u8
+HMTV	timeout	https://mumbai-edge.smartplaytv.in/HMTV/index.m3u8
 HMTV (720p)	http 404	https://cdn-1.pishow.tv/live/280/master.m3u8
 HNN 24x7	http 403	https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8
+Hogan's Heroes	http 429	https://jmp2.uk/plu-68939e206727ec919bb39061.m3u8
 Hollywood	timeout	http://31.148.48.15/MGM_HD/index.m3u8
 Hollywood	timeout	http://31.148.48.15/AMC/index.m3u8
 Hollywood Ukraine	timeout	http://dtv.vol.net.ua/Hollywood-HD/index.m3u8
-Home.Made.Nation	http 429	https://jmp2.uk/plu-5dc1cb279c91420009db261d.m3u8
 Hornbill TV (576p)	http 404	https://cdn-2.pishow.tv/live/1463/master.m3u8
-HSTV	http 504	https://live.castmaxcloud.com/live/hstv.m3u8
+HSTV	timeout	https://live.castmaxcloud.com/live/hstv.m3u8
 I Love Lucy	http 429	https://jmp2.uk/plu-63a2f1dda0d69700078b7cba.m3u8
-I Love Lucy	http 429	https://jmp2.uk/plu-634f3011f4fff20007431641.m3u8
 IBC 24	http 403	https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8
 iCarly	http 429	https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8
 iCarly	http 429	https://jmp2.uk/plu-620ff0a01f9e8700076c6f9d.m3u8
 iCarly	http 429	https://jmp2.uk/plu-6450209d939a5900084dba1d.m3u8
 ICC plus	http 404	https://icchls.wns.live/hls/stream.m3u8
 Ice Pilots	http 429	https://jmp2.uk/plu-5ce40f42ba7f7f5ea9518fe1.m3u8
-Ice Pilots	http 429	https://jmp2.uk/plu-62cd97fb9f8154000727516c.m3u8
-Ice Pilots	http 429	https://jmp2.uk/plu-61b9edc4a4ca6100070bb407.m3u8
 Il Banco dei Pugni	http 429	https://jmp2.uk/plu-60e4507a06171800072339a3.m3u8
-Imai TV	http 404	https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8
 Inazuma Eleven	http 429	https://jmp2.uk/plu-632c6df43d2bc5000751f621.m3u8
-Inazuma Eleven	http 429	https://jmp2.uk/plu-611e75226b7f420007c3f319.m3u8
 Inazuma Eleven	http 429	https://jmp2.uk/plu-612375086abc84000738fc03.m3u8
 Ind 24	http 404	https://livestream.jswk.online/ind24/live/index.m3u8
 India Daily Live (1080p)	ClientConnectorDNSError	https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/india-daily-24x7/index.m3u8
@@ -525,29 +501,20 @@ India Today	http 404	https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-293160/mast
 India Today Ⓨ	html/portal page	https://www.youtube.com/watch?v=sYZtOFzM78M
 Indigenous Television	http 403	https://np.truestreamz.com/broadcaster/INDIGENOUSmob.stream/playlist.m3u8
 Indo Oz TV (720p)	http 404	https://stream.e2is.in/hls/indoztv.m3u8
-INews	timeout	https://mumbai-edge.smartplaytv.in/INews/index.m3u8
+INews	http 404	https://mumbai-edge.smartplaytv.in/INews/index.m3u8
 INews	http 403	https://mumt03.tangotv.in/Dsly5z3HINEWS/index.m3u8
 INews (720p)	http 404	https://cdn-1.pishow.tv/live/411/master.m3u8
-Ink Master	http 429	https://jmp2.uk/plu-60807fd5db701400078219c2.m3u8
 Inside Crime	http 403	https://blaze-fast-inside-crime-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-fast-inside-crime-amagi/playlist.m3u8
-Instant Saga	http 429	https://jmp2.uk/plu-60549e98061b5f000776866a.m3u8
 Investiga	http 429	https://jmp2.uk/plu-5dcde27ffae9520009c0c75a.m3u8
 Investiga	http 429	https://jmp2.uk/plu-5cf96b8f4f1ca3f0629f4bf1.m3u8
 Iron Chef	http 429	https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8
-Iron Chef	http 429	https://jmp2.uk/plu-682b3932faaa60cd7dbf87b4.m3u8
 Iron Chef	http 429	https://jmp2.uk/plu-682b39defaaa60cd7dbfa5c3.m3u8
 Ishara TV (1080p)	http 404	https://epiconvh.akamaized.net/live/ishaara/master.m3u8
 ITN	http 403	https://str001.peotv.lk/ndrm/live/itn/master.m3u8
-ITV 1	timeout	http://45.14.84.37/itv1/index.m3u8
-ITV 1	timeout	http://92.114.85.81:8000/play/a00y/index.m3u8
 ITV 2	timeout	http://45.14.84.37/itv2/index.m3u8
-ITV 2	timeout	http://92.114.85.77:8000/play/a041
 ITV 3	timeout	http://45.14.84.37/itv3/index.m3u8
-ITV 3	timeout	http://92.114.85.77:8000/play/a04z
 ITV 4	timeout	http://45.14.84.37/itv4/index.m3u8
-ITV 4	timeout	http://92.114.85.77:8000/play/a05z
 ITVBe Ⓢ	timeout	http://92.114.85.77:8000/play/a09h
-JAG	http 429	https://jmp2.uk/plu-66a105f4a79dea0008aa5e0f.m3u8
 Jaihind TV	http 403	https://mumt03.tangotv.in/Dsly5z3HJAIHIND/index.m3u8
 Jalsha Movies HD (1080p)	timeout	https://live.dinesh29.com.np/stream/jiotvplus/jalshamovieshd/master.m3u8
 Jan TV	http 403	https://mumt03.tangotv.in/Dsly5z3HJANTV/index.m3u8
@@ -559,10 +526,6 @@ Jersey Shore	http 429	https://jmp2.uk/plu-609bfa51fbecc1000733152e.m3u8
 Jiangsu Public & News Channel	timeout	http://183.207.248.71/gitv/live1/G_JSGG/G_JSGG
 Jinvani Channel	http 403	https://mumt03.tangotv.in/Dsly5z3HJINVANI/index.m3u8
 Jinvani Channel (720p)	http 404	https://cdn-2.pishow.tv/live/989/master.m3u8
-Jornada nas Estrelas: A Nova Geracao	http 429	https://jmp2.uk/plu-69162ad79505d0f3b1ebf07d.m3u8
-Jornada nas Estrelas: Deep Space Nine	http 429	https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8
-Jornada nas Estrelas: Voyager	http 429	https://jmp2.uk/plu-69162b1ef189e235142b17ab.m3u8
-Judge Nosey	http 429	https://jmp2.uk/plu-5e9decb953e157000752321c.m3u8
 Jus Hindi	timeout	http://103.154.3.101:5001/live/960.m3u8
 Jus One	timeout	http://103.154.3.101:5001/live/961.m3u8
 Jus Punjabi	timeout	http://103.154.3.101:5001/live/959.m3u8
@@ -577,15 +540,11 @@ Kantipur TV	timeout	http://103.213.31.109:90/KantipurPiracyHD/playlist.m3u8
 Kantipur TV	http 404	https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8
 Kappa TV	http 403	https://mumt03.tangotv.in/Dsly5z3HKAPPATV/index.m3u8
 KBC News	http 404	https://stream.ottlive.co.in/kbcnews/index.m3u8
-KBP Times	timeout	https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8
 Kerala Today TV	http 404	https://live.skystream.in/live/krlatoday/index.m3u8
 Kerala Vision	http 403	https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8
 Khushboo Bangla (720p)	http 404	https://cdn-4.pishow.tv/live/1473/master.m3u8
-Kids Movie Club	http 429	https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8
-Kids TV	http 503	http://origin5.mediacdn.ru/live/kidstv/index.m3u8
 La Rosa de Guadalupe	timeout	http://192.168.1.36:8080/canal.m3u8
 Laff	http 404	https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
-Las Tortugas Ninja	http 429	https://jmp2.uk/plu-63dd5d7a4e83e700088fbca8.m3u8
 Laxmi TV Gujarati	http 404	http://27.124.71.27/Sun_Bangla/index.m3u8
 Le miracle de l'amour	http 429	https://jmp2.uk/plu-60549c238c3f21000753d3e0.m3u8
 Le sorelle McLeod	http 429	https://jmp2.uk/plu-60a2837f8154ab0007c4dcdf.m3u8
@@ -598,18 +557,18 @@ Little Stars Universe	http 429	https://jmp2.uk/plu-51c75f7bb6f26ba1cd00002f.m3u8
 Live Music	http 429	https://jmp2.uk/plu-5873fc21cad696fb37aa9054.m3u8
 Living India News (1080p)	ClientConnectorDNSError	https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/living-india-news/index.m3u8
 Logo Pluto TV	http 429	https://jmp2.uk/plu-5ce5a8954311f992edbe1da2.m3u8
+Lok Sabha TV (1080p)	timeout	https://playhls.media.nic.in/hls/live/lstv/lstv.m3u8
 Los archivos del FBI	http 429	https://jmp2.uk/plu-5f1acbed25948a0007ffbe65.m3u8
 Los Asesinatos de Midsomer	http 429	https://jmp2.uk/plu-5f1aca8310a30e00074fab92.m3u8
 Lost Cartoon Treasures	http 404	https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8
 Louis La Brocante	http 429	https://jmp2.uk/plu-5f8ed6d569d2d4000864a976.m3u8
 Love & Hip Hop	http 429	https://jmp2.uk/plu-5d51ddf0369acdb278dfb05e.m3u8
 Lucas & Friends	http 404	https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8
+M3U World 4K	http 429	https://m3uworld4k.paid4k.workers.dev/index.m3u8
 Maasranga TV	http 404	https://tvsen5.aynaott.com/maasrangatv/index.m3u8
 MacGyver	http 429	https://jmp2.uk/plu-654a59742c1d33000865a797.m3u8
 MacGyver	http 429	https://jmp2.uk/plu-6245ccd0c6cdb800074632e4.m3u8
 MacGyver	http 429	https://jmp2.uk/plu-654a59d483595c0008187514.m3u8
-MacGyver	http 429	https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8
-MacGyver	http 429	https://jmp2.uk/plu-63eb95baa99571000898a078.m3u8
 Madha TV	http 403	https://mumt07.tangotv.in/zHjX9OFlMADHATV/index.m3u8
 Maha Movie (576p)	http 404	https://cdn-6.pishow.tv/live/10007/master.m3u8
 Maha Punjabi	http 404	https://fta.ektv.in/live/640/master.m3u8
@@ -621,13 +580,19 @@ Manoranjan Grand (720p)	http 404	https://cdn-1.pishow.tv/live/1011/master.m3u8
 Manoranjan Movies (720p)	http 404	https://cdn-2.pishow.tv/live/228/master.m3u8
 Manoranjan TV	http 404	https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8
 Manoranjan TV (720p)	http 404	https://cdn-1.pishow.tv/live/1013/master.m3u8
+Married with Children	http 429	https://jmp2.uk/plu-66bb3212fe11e5000883ea6b.m3u8
+Mas adrenalina	http 429	https://jmp2.uk/plu-687fea9a4fa995eff284a1c8.m3u8
 Mashriq TV	http 404	https://cdn4.mjunoon.tv:8087/streamtest/108M/chunks.m3u8
+MasterChef	http 429	https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8
+MasterChef	http 429	https://jmp2.uk/plu-5e3ddbd27091820009f86dd9.m3u8
 Mastiii	http 404	https://tvsen3.aynaott.com/er7jmpVF/index.m3u8
 Mastiii (1080p)	http 400	https://sablive-ddpb.akamaized.net/mastii/playlist.m3u8
+Matlock	http 429	https://jmp2.uk/plu-63da365f60bc8f0008a50f44.m3u8
 Matlock	http 429	https://jmp2.uk/plu-60f754f98185580007eb0754.m3u8
 Matribhumi TV	http 404	http://live.playmax.live/matribhumi/index.m3u8
 Mattel Junior	http 429	https://jmp2.uk/plu-6888928eb52fb742416673d2.m3u8
 Mattel Junior	http 429	https://jmp2.uk/plu-686e74b0e48af72bc266e798.m3u8
+Mattel Junior	http 429	https://jmp2.uk/plu-686cfe983ffa5e0c91cdb5df.m3u8
 Max Middle East (1080p)	ClientConnectorDNSError	https://nxtlive.net/sliv/stream.php?id=94312380256&e=.m3u8
 Mazhavil Manorama	http 403	https://mumt07.tangotv.in/zHjX9OFlMAZHAVILMANORAMAHD/index.m3u8
 Mazhavil Manorama HD (1080p)	http 404	https://cdn-7.pishow.tv/live/1129/master.m3u8
@@ -656,13 +621,13 @@ MK Six (720p) [Not 24/7]	http 404	https://cdn-3.pishow.tv/live/1253/master.m3u8
 MK Tunes (720p) [Not 24/7]	http 404	https://cdn-3.pishow.tv/live/433/master.m3u8
 MK TV (720p) [Not 24/7]	http 404	https://cdn-3.pishow.tv/live/1482/master.m3u8
 MLB	http 429	https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8
-Modern Marvels	http 429	https://jmp2.uk/plu-6540ff2d770cf1000866b90a.m3u8
-Modern Marvels	http 429	https://jmp2.uk/plu-6578812b12d5ee000884c5c6.m3u8
-Modern Marvels	http 429	https://jmp2.uk/plu-6578878132c1b300089aa005.m3u8
 Modern Marvels by HISTORY	http 429	https://jmp2.uk/plu-65775d29dfed030008cb3db2.m3u8
 Mojo TV	http 403	https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8
 Monara TV	http 404	https://jk3lz8xklw79-hls-live.5centscdn.com/lpl/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
+More Pluto TV Comedy	http 429	https://jmp2.uk/plu-62e91c3add66e00007eeb24c.m3u8
 More True Crime	http 429	https://jmp2.uk/plu-6532e6a9bdf3cf000887ab29.m3u8
+More TV Drama	http 429	https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8
+More TV Sitcoms	http 429	https://jmp2.uk/plu-6132619f9ddaa50007e7dd86.m3u8
 More4 Ⓢ	timeout	http://92.114.85.81:8000/play/a03p/index.m3u8
 Most Haunted	http 429	https://jmp2.uk/plu-66d722d31878f200081c2c64.m3u8
 Most Haunted	http 429	https://jmp2.uk/plu-6081648340382e0007f73d45.m3u8
@@ -670,7 +635,7 @@ Moviedome	http 429	https://jmp2.uk/plu-615c1e5ce3039400070a0547.m3u8
 Movies Now	http 404	http://27.124.71.27/Movies_Now/index.m3u8
 Movies!	http 403	https://bozztv.com/dvrfl03/hdirect/hdirect-ovair1-movies!/index.m3u8
 MST3K	http 429	https://jmp2.uk/plu-545943f1c9f133a519bbac92.m3u8
-MTV (1080p)	timeout	http://103.253.18.58:8000/play/a01t
+MTV (1080p)	http 403	http://103.253.18.58:8000/play/a01t
 MTV Are you the One?	http 429	https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8
 MTV Catfish	http 429	https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8
 MTV Catfish	http 429	https://jmp2.uk/plu-625461ef01f27a0007976ad1.m3u8
@@ -685,13 +650,6 @@ MTV Drag	http 429	https://jmp2.uk/plu-64510d3ad3fdde00080951f2.m3u8
 MTV en Espanol	http 429	https://jmp2.uk/plu-5cf96d351652631e36d4331f.m3u8
 MTV Jersey Shore	http 429	https://jmp2.uk/plu-68b9b0dbf9cf3d7cb9f56d88.m3u8
 MTV Jovens e Maes	http 429	https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8
-MTV Pluto TV	http 429	https://jmp2.uk/plu-5fab088b3279760007d4e4fd.m3u8
-MTV Pluto TV	http 429	https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8
-MTV Pluto TV	http 429	https://jmp2.uk/plu-5ca672f515a62078d2ec0ad2.m3u8
-MTV Reality	http 429	https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8
-MTV Reality	http 429	https://jmp2.uk/plu-5de91b7ea86ee60009d89e75.m3u8
-MTV Reality	http 429	https://jmp2.uk/plu-64f89fcfd661bb00081ba45c.m3u8
-MTV Ridiculousness	http 429	https://jmp2.uk/plu-5e98a911c881310007d7aae2.m3u8
 MTV Ridiculousness	http 429	https://jmp2.uk/plu-64f9cccf110545000837912e.m3u8
 MTV Rocks	http 429	https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8
 MTV Rocks	http 429	https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8
@@ -702,7 +660,7 @@ My Kidz	http 403	https://cdn10jtedge.indihometv.com/atm/DASH/mykids/manifest.mpd
 My Kidz	ClientConnectorDNSError	https://op-group1-swiftservehd-1.dens.tv/h/h191/index.m3u8
 My TV	http 404	https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
 Mystery TV	http 403	https://blaze-fast-mystery-tv-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-fast-mystery-tv-amagi/playlist.m3u8
-N Vision	timeout	https://ipcloud.live/nvision/nvisionhd/index.m3u8
+N Vision	http 404	https://ipcloud.live/nvision/nvisionhd/index.m3u8
 Nagaland TV (576p)	http 404	https://cdn-6.pishow.tv/live/10014/master.m3u8
 Namdhari TV	http 404	https://namdhari.tv/live/sbs1.m3u8
 Namdhari TV	timeout	https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8
@@ -710,10 +668,8 @@ NAN TV	http 404	https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTA
 Naruto	http 429	https://jmp2.uk/plu-65d5fc39a25d5e00082895c4.m3u8
 Naruto	http 429	https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8
 Naruto en espanol	http 429	https://jmp2.uk/plu-5ee92e72fb286e0007285fec.m3u8
-Naruto Shippuden	http 429	https://jmp2.uk/plu-64c92f965580090008084968.m3u8
 Naruto Shippuden	http 429	https://jmp2.uk/plu-64c92fea3c3344000869e8a9.m3u8
 Nash Bridges	http 429	https://jmp2.uk/plu-666021cccb3ea10008406866.m3u8
-Nashville	http 429	https://jmp2.uk/plu-65cf8d7428730900087c5907.m3u8
 Nat Geo	timeout	http://141.94.193.53:80/Nat_Geo_HD/index.m3u8
 Nat Geo People (576i) Ⓢ	timeout	http://92.114.85.87:8016/play/a003/index.m3u8
 National Geographic	http 451	https://live-fi.tvkaista.net/national-geographic/live.m3u8?hd=true
@@ -751,8 +707,10 @@ News Nation 81	http 404	https://live.newsnation81.com/newsnation81/newsnation81/
 News State MP & CHG	http 429	https://jmp2.uk/stvp-IN4000012ML
 News State Punjab Haryana Himachal	http 429	https://jmp2.uk/stvp-IN300083R1
 News State UP & UK	http 429	https://jmp2.uk/stvp-IN3000846P
+News18 Bihar Jharkhand	empty manifest	https://n18syndication.akamaized.net/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/master.m3u8
 News18 India Ⓨ	http 451	https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8
 News18 Kerala	http 451	https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8
+News18 Tamil Nadu	empty manifest	https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8
 News18 UP Uttarakhand	http 451	https://nw18live.cdn.jio.com/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/index.m3u8
 News24 Ⓨ	html/portal page	https://www.youtube.com/@News24thinkfirst/live
 NewsX World	http 403	https://mumt03.tangotv.in/Dsly5z3HNEWSXWORLD/index.m3u8
@@ -767,10 +725,8 @@ Nick Jr.	http 403	http://176.61.157.250/NickJr/index.m3u8
 Nick Jr.	not an m3u8	https://streamer-jv9.pages.dev/italy/nickjr.m3u
 Nick Jr. (576p)	ClientConnectorError	http://103.167.255.18:8085/play/a0kx/index.m3u8
 Nick Jr. (Poland) (576i) Ⓢ	timeout	http://92.114.85.87:8013/play/a004/index.m3u8
-Nick Jr. Club	http 429	https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8
 Nick Jr. Club	http 429	https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8
 Nick Jr. Club	http 429	https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8
-Nick Jr. Pluto TV	http 429	https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8
 Nick Jr. Pluto TV	http 429	https://jmp2.uk/plu-62bdb75c3afd1200079146a6.m3u8
 Nick Schweiz	http 403	https://hostemea1236.s.gy/hostemea/nickschweiz/28/25/65/74/gg/locos.m3u8
 Nick Ⓖ	http 500	https://0d26a00dfbb1.airspace-cdn.cbsivideo.com/nick1999/master/nick1999.m3u8
@@ -780,18 +736,13 @@ Nickelodeon	http 403	http://185.227.34.104/stream/117/index.m3u8
 Nickelodeon (576p)	timeout	http://103.178.78.151:7505/play/a0v1/index.m3u8
 Nickelodeon (Poland) (576i) Ⓢ	timeout	http://92.114.85.87:8013/play/a005/index.m3u8
 Nickelodeon Asia	timeout	http://103.165.207.108:8000/play/a00v/index.m3u8
-Nickelodeon Clasico	http 429	https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
-Nickelodeon Classico	http 429	https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8
 Nickelodeon Classics	http 429	https://jmp2.uk/plu-67f3eb800a1beb98767ca748.m3u8
-Nickelodeon en espanol	http 429	https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8
-Nickelodeon Global	ClientConnectorError	http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8
 Nickelodeon Pluto TV	http 429	https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8
 Nickelodeon Teen	http 429	https://jmp2.uk/plu-5f0d668b872e4400073acc68.m3u8
 Nickelodeon Teen	http 429	https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8
 Nickelodeon Teen	http 429	https://jmp2.uk/plu-5fab09a8749b1a00077d35d2.m3u8
 Nickelodeon Toons	http 429	https://jmp2.uk/plu-5ede448d3d50590007a4419e.m3u8
 Nickelodeon Toons	http 429	https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8
-Nickelodeon Toons	http 429	https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8
 Nicktoons	http 403	http://94.130.48.67:8042/stream/112/index.m3u8
 Nicktoons	http 429	https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8
 Nicktoons (Poland) (576i) Ⓢ	timeout	http://92.114.85.87:8013/play/a008/index.m3u8
@@ -803,11 +754,9 @@ NTV	http 404	https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
 Numbers	http 429	https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8
 Numeros	http 429	https://jmp2.uk/plu-67f960680072d6b187a0682e.m3u8
 NYXT	http 403	https://reflect-stream-bronxnet.cablecast.tv/live-10/live/live.m3u8
+O Reino Infantil	http 429	https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8
 Oggy e as Baratas Tontas	http 429	https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8
-Oli TV	http 404	https://hlslive.olidigital.in/olitv/olitv/index.m3u8
-Oli TV	http 404	https://live.olidigital.in/olitv/olitv/index.m3u8
 On The Case	http 429	https://jmp2.uk/plu-62cd971cec90c20007081050.m3u8
-On The Case	http 429	https://jmp2.uk/plu-62cd9f1cda044a00077b8f41.m3u8
 On The Case	http 429	https://jmp2.uk/plu-62cdad7b5c38c00007f566c2.m3u8
 One Golf	timeout	http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8
 One Paschima	http 404	https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8
@@ -817,10 +766,9 @@ One Piece	http 429	https://jmp2.uk/plu-6380c94947c72b0007ee9a13.m3u8
 One TV (720p)	timeout	http://137.59.86.218:1935/live/onetv/playlist.m3u8
 Only Bharat	http 403	https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8
 Orange Bangla TV (720p)	http 404	https://cdn-4.pishow.tv/live/1499/master.m3u8
-Os Smurfs	http 429	https://jmp2.uk/plu-68b88ae1943f6fb1fb2ad749.m3u8
 Oscar Movies Bhojpuri (720p)	http 404	https://cdn-4.pishow.tv/live/233/master.m3u8
 Paramount Movie Channel	http 429	https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
-Paramount Network	ClientConnectorError	http://195.184.91.188:8080/play/14/index.m3u8
+Paramount Network de Pluto TV	http 429	https://jmp2.uk/plu-68d566603d3a9580eb461251.m3u8
 Paramount+ Picks	http 429	https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8
 Paranormal State	http 429	https://jmp2.uk/plu-60804d85858bd00007c5d591.m3u8
 Pasiones Latin America	http 403	http://45.224.97.181:9999/Pasiones/index.m3u8
@@ -832,7 +780,6 @@ Perry Mason	http 429	https://jmp2.uk/plu-63e20bd160bc8f0008b4c949.m3u8
 Perry Mason	http 429	https://jmp2.uk/plu-6197086891ddd4000739941a.m3u8
 PK Sports	ClientConnectorDNSError	https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8
 Planeta Junior	ClientConnectorDNSError	https://deaplaneta-planetakidz-2-it.samsung.wurl.tv/playlist.m3u8
-Pluto Classic Movie Westerns	http 429	https://jmp2.uk/plu-66dad50215d2c60008d7afbd.m3u8
 Pluto TV A La Mexicana	http 429	https://jmp2.uk/plu-5dfcde52d28b09000a42d7a2.m3u8
 Pluto TV Action	http 429	https://jmp2.uk/plu-65004605110545000842035d.m3u8
 Pluto TV Action	http 429	https://jmp2.uk/plu-61c095861782bd000780e0ba.m3u8
@@ -846,6 +793,7 @@ Pluto TV Amor y Mentiras	http 429	https://jmp2.uk/plu-698a45156dc3c71eb1ba6599.m
 Pluto TV Animais	http 429	https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8
 Pluto TV Anime	http 429	https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8
 Pluto TV Anime	http 429	https://jmp2.uk/plu-68d25b620a0f3829b116bb6f.m3u8
+Pluto TV Anime	http 429	https://jmp2.uk/plu-5dcde17bf6591d0009839e02.m3u8
 Pluto TV Anime Movies	http 429	https://jmp2.uk/plu-67ed8f7e443f0671bc2b2368.m3u8
 Pluto TV Aventura	http 429	https://jmp2.uk/plu-5ddc266f80e3550009136843.m3u8
 Pluto TV Bang Bang	http 429	https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8
@@ -854,16 +802,13 @@ Pluto TV Cine Accion	http 429	https://jmp2.uk/plu-5dcb62e63d4d8f0009f36881.m3u8
 Pluto TV Cine Clasico	http 429	https://jmp2.uk/plu-609059dc63be6e0007b4eca6.m3u8
 Pluto TV Cine Classicos	http 429	https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
 Pluto TV Cine Comedia	http 429	https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
-Pluto TV Cine Comedia	http 429	https://jmp2.uk/plu-5dcdde78f080d900098550e4.m3u8
 Pluto TV Cine Comedia	http 429	https://jmp2.uk/plu-5f513564e4622a0007c578c0.m3u8
 Pluto TV Cine Comedia Romantica	http 429	https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8
 Pluto TV Cine Crime	http 429	https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8
 Pluto TV Cine Crimen	http 429	https://jmp2.uk/plu-624af40c004f8000079b784d.m3u8
-Pluto TV Cine Drama	http 429	https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8
 Pluto TV Cine Drama	http 429	https://jmp2.uk/plu-5dcddfcb229eff00091b6bdf.m3u8
 Pluto TV Cine Estelar	http 429	https://jmp2.uk/plu-5dcde437229eff00091b6c30.m3u8
 Pluto TV Cine Familia	http 429	https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8
-Pluto TV Cine Familia	http 429	https://jmp2.uk/plu-5dd6ddb30a1d8a000908ed4c.m3u8
 Pluto TV Cine Inspiracao	http 429	https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8
 Pluto TV Cine Inspirador	http 429	https://jmp2.uk/plu-6806d519fea7414f33f57016.m3u8
 Pluto TV Cine Romance	http 429	https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8
@@ -873,12 +818,12 @@ Pluto TV Cine Suspenso	http 429	https://jmp2.uk/plu-5ddc4e8bcbb9010009b4e84f.m3u
 Pluto TV Classic TV	http 429	https://jmp2.uk/plu-5d134a74ca91eedee1630faa.m3u8
 Pluto TV Classic TV Variety	http 429	https://jmp2.uk/plu-68d25c623175a2780d051d3a.m3u8
 Pluto TV Comedy	http 429	https://jmp2.uk/plu-62e92178946c8000079a3160.m3u8
-Pluto TV Comedy	http 429	https://jmp2.uk/plu-5a4d3a00ad95e4718ae8d8db.m3u8
 Pluto TV Comedy Movies	http 429	https://jmp2.uk/plu-62ea3d24b8e02600071fa296.m3u8
 Pluto TV Crime	http 429	https://jmp2.uk/plu-5e7b6c60fd20c50007910bf5.m3u8
 Pluto TV Crime	http 429	https://jmp2.uk/plu-5d767790d0438aceb41d03ae.m3u8
 Pluto TV Crime Drama	http 429	https://jmp2.uk/plu-65a6a7a00c7ff50008cba07b.m3u8
 Pluto TV Crime Drama	http 429	https://jmp2.uk/plu-62e92708a7ce600007b2676a.m3u8
+Pluto TV Crime Drama	http 429	https://jmp2.uk/plu-5f31fd1b4c510e00071c3103.m3u8
 Pluto TV Crime Movies	http 429	https://jmp2.uk/plu-5f4d8594eb979c0007706de7.m3u8
 Pluto TV Cult Films	http 429	https://jmp2.uk/plu-5c665db3e6c01b72c4977bc2.m3u8
 Pluto TV Desenhos Classicos	http 429	https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8
@@ -888,7 +833,6 @@ Pluto TV Drama	http 429	https://jmp2.uk/plu-5b4e92e4694c027be6ecece1.m3u8
 Pluto TV Drama Movies	http 429	https://jmp2.uk/plu-62bdb0bcd707b9000739d2e5.m3u8
 Pluto TV Dramas Coreanos	http 429	https://jmp2.uk/plu-6185a9a88b2ce30007de5128.m3u8
 Pluto TV Dramas Coreanos Teen	http 429	https://jmp2.uk/plu-6661d5424b10960008599fa3.m3u8
-Pluto TV E-Sports	http 429	https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8
 Pluto TV Estrellas de Accion	http 429	https://jmp2.uk/plu-5e972a21ad709d00074195ba.m3u8
 Pluto TV Fantastic	http 429	https://jmp2.uk/plu-5b64a245a202b3337f09e51d.m3u8
 Pluto TV Fantasy & Horror	http 429	https://jmp2.uk/plu-685041d936c9361b1921c26c.m3u8
@@ -902,7 +846,6 @@ Pluto TV Franchise Favorites	http 429	https://jmp2.uk/plu-68fbf8101d26140175db8b
 Pluto TV Game Shows	http 429	https://jmp2.uk/plu-6036e7c385749f00075dbd3b.m3u8
 Pluto TV History	http 429	https://jmp2.uk/plu-5d767b1c126c65d0a307355f.m3u8
 Pluto TV History	http 429	https://jmp2.uk/plu-5d4af1803e7983b391d73b13.m3u8
-Pluto TV History	http 429	https://jmp2.uk/plu-5a4d35dfa5c02e717a234f86.m3u8
 Pluto TV Hometown Drama	http 429	https://jmp2.uk/plu-69d6c7befde57cd5ba0160c3.m3u8
 Pluto TV Horror	http 429	https://jmp2.uk/plu-62ea3f8a38acc80007072d26.m3u8
 Pluto TV Horror	http 429	https://jmp2.uk/plu-569546031a619b8f07ce6e25.m3u8
@@ -910,6 +853,7 @@ Pluto TV Icons	http 429	https://jmp2.uk/plu-64b585f84ea480000838e446.m3u8
 Pluto TV Investigacao	http 429	https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8
 Pluto TV Junior	http 429	https://jmp2.uk/plu-5f1aa9bcd8160700076d45d1.m3u8
 Pluto TV Junior	http 429	https://jmp2.uk/plu-5f8ecb336537e8000764a17f.m3u8
+Pluto TV Junior	http 429	https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8
 Pluto TV Junior	http 429	https://jmp2.uk/plu-5dcde2ac4bc6c500094ab45b.m3u8
 Pluto TV Kids	http 429	https://jmp2.uk/plu-5ad8d54be738977e2c310940.m3u8
 Pluto TV Kids	http 429	https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8
@@ -922,10 +866,8 @@ Pluto TV Kids Spain	http 429	https://jmp2.uk/plu-5f1aab1d29b39600073e243f.m3u8
 Pluto TV Lives	http 429	https://jmp2.uk/plu-5d8beeb39b5d5d5f8c672530.m3u8
 Pluto TV Military	http 429	https://jmp2.uk/plu-5bb3fea0f711fd76340eebff.m3u8
 Pluto TV Minuto Para Ganar	http 429	https://jmp2.uk/plu-5e46e64dc73db400094b5f0b.m3u8
-Pluto TV Misterios Medicos	http 429	https://jmp2.uk/plu-5f230e416b68ff00075b0139.m3u8
 Pluto TV Movies	http 429	https://jmp2.uk/plu-5c5c3b948002db3c3e0b262e.m3u8
 Pluto TV Movies	http 429	https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8
-Pluto TV Naturaleza	http 429	https://jmp2.uk/plu-5dd85eac039bba0009e86d1d.m3u8
 Pluto TV Nature	http 429	https://jmp2.uk/plu-5be1c3f9851dd5632e2c91b2.m3u8
 Pluto TV Negocio Fechado	http 429	https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8
 Pluto TV Netmovies	http 429	https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8
@@ -952,6 +894,7 @@ Pluto TV Retro Toons	http 429	https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8
 Pluto TV Retro Toons	http 429	https://jmp2.uk/plu-5c5c2b9d8002db3c3e0b1c6d.m3u8
 Pluto TV Romance	http 429	https://jmp2.uk/plu-5a66795ef91fef2c7031c599.m3u8
 Pluto TV Sanctuary	http 429	https://jmp2.uk/plu-63eb57d6c111bc0008fe2658.m3u8
+Pluto TV Sci-Fi	http 429	https://jmp2.uk/plu-60ed498c4248a400077c0b9d.m3u8
 Pluto TV Sci-Fi	http 429	https://jmp2.uk/plu-61f9598588f86000078ee7d6.m3u8
 Pluto TV Sci-Fi	http 429	https://jmp2.uk/plu-5f6a38eaa5b68b0007a00e7a.m3u8
 Pluto TV Sci-Fi	http 429	https://jmp2.uk/plu-66166cb1307fa30008f275e7.m3u8
@@ -992,6 +935,13 @@ Pluto TV The Twilight Zone	http 429	https://jmp2.uk/plu-67352ed93a61d4000881f9fa
 Pluto TV Thrillers	http 429	https://jmp2.uk/plu-5f1ac8a87cd38d000745d7cf.m3u8
 Pluto TV Thrillers	http 429	https://jmp2.uk/plu-5dbfedccc563080009b60f4a.m3u8
 Pluto TV Thrillers	http 429	https://jmp2.uk/plu-5b4e69e08291147bd04a9fd7.m3u8
+Pluto TV Trending Now	http 429	https://jmp2.uk/plu-673247127d5da5000817b4d6.m3u8
+Pluto TV True Crime	http 429	https://jmp2.uk/plu-62e9289f8d467f0007fbc701.m3u8
+Pluto TV True Crime	http 429	https://jmp2.uk/plu-5812be1c249444e05d09cc50.m3u8
+Pluto TV Turbo	http 429	https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
+Pluto TV Westerns	http 429	https://jmp2.uk/plu-62bdacc96a3751000811842d.m3u8
+Pluto TV Westerns	http 429	https://jmp2.uk/plu-5b4e94282d4ec87bdcbb87cd.m3u8
+Pluto TV Wild West	http 429	https://jmp2.uk/plu-68c01732b3900870ec74766f.m3u8
 Pluto TV Wild West	http 429	https://jmp2.uk/plu-68c01785b3900870ec7480e4.m3u8
 Pluto TV Wild West	http 429	https://jmp2.uk/plu-68c017bf337652ee75db201f.m3u8
 Pluto TV Wipeout	http 429	https://jmp2.uk/plu-6909e5c3a3a4b49706b8373b.m3u8
@@ -1008,11 +958,12 @@ Pratham News	http 403	https://mumt03.tangotv.in/Dsly5z3HPRATHAMNEWS/index.m3u8
 Pravah Picture HD (1080p)	timeout	https://live.dinesh29.com.np/stream/jiotvplus/starpravahpicturehd/master.m3u8
 Prima STAR Ⓖ	http 403	https://prima-ott-live.ssl.cdn.cra.cz/channels/prima_star/playlist/cze/live_hd.m3u8?offsetSeconds=0&url=0
 Prime Canada TV	http 404	http://cdn27.live247stream.com/primecanada/247/primecanada/stream1/playlist.m3u8
+Prime News	http 404	https://stream.ottlive.co.in/primenews/index.m3u8
 PTC Chakde (720p)	http 404	https://cdn-1.pishow.tv/live/449/master.m3u8
 PTC Dhol (720p)	ClientConnectorDNSError	https://streaming.ptcplay.com/ptcdholtvINOne/smil:Live.smil/playlist.m3u8
 PTC News (576p)	http 404	https://cdn-4.pishow.tv/live/1502/master.m3u8
 Public 4K TV	ClientConnectorError	http://103.180.240.141:8080/hls/main1/playlist.m3u8
-Public Music	timeout	https://mumbai-edge.smartplaytv.in/publicmusickannada/index.m3u8
+Public Music	http 404	https://mumbai-edge.smartplaytv.in/publicmusickannada/index.m3u8
 Public Music (720p) [Not 24/7]	http 404	https://cdn-3.pishow.tv/live/441/master.m3u8
 Public TV (720p)	http 404	https://cdn-3.pishow.tv/live/439/master.m3u8
 Punjabi Hits (1080p)	ClientConnectorDNSError	https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/punjabi-hits/index.m3u8
@@ -1020,21 +971,23 @@ Punjabi TV	http 403	https://mumt07.tangotv.in/zHjX9OFlPUNJABITV/index.m3u8
 Punjabi Zindabad (360p) [Not 24/7]	ClientConnectorDNSError	http://stream.pztv.online/pztv/playlist.m3u8
 Puthiya Thalaimurai	http 403	https://mumt07.tangotv.in/zHjX9OFlPUTHIYAEXPRESS/index.m3u8
 Puto TV Classic TV Crime Drama	http 429	https://jmp2.uk/plu-696e61287d2afdec4ff2cb75.m3u8
-Q TV	http 404	https://tvsen6.aynaott.com/3PjZZahm/index.m3u8
+R Plus	http 404	https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
 R Plus Gold (720p)	http 404	https://cdn-4.pishow.tv/live/1231/master.m3u8
 Raavi TV (576p) [Not 24/7]	timeout	http://116.90.120.149:8000/play/a01f/index.m3u8
 Raj Musix Telugu	http 403	https://mumt07.tangotv.in/zHjX9OFlRAJMUSIXTELUGU/index.m3u8
 Raj Musix Telugu (720p)	http 404	https://cdn-1.pishow.tv/live/1213/master.m3u8
 Raj News Kannada	http 404	https://mumt03.tangotv.in/Dsly5z3HRAJNEWSKANDA/index.m3u8
 Raj News Telugu (1080p) [Not 24/7]	http 404	https://livestream.rajtvnet.in/hlslive/Admin/px08241089/live/Raj_News_Telugu/master_1.m3u8
+Rawhide	http 429	https://jmp2.uk/plu-634f307c7a068e00072c9982.m3u8
 RDX Goa	http 401	https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
 Reporter TV	http 403	https://mumt07.tangotv.in/zHjX9OFlREPORTERTV/index.m3u8
 Republic Business	http 403	https://rbusiness.cdn.runn.tv/amg01218c8/hls.m3u8
 Republic Kannada (1080p)	http 404	https://vg-republictvlive.akamaized.net/ptnr-republicweb/title-Republic_TV_Kannada/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1acd1ce1-c6a7-4ae4-afa1-133ffb111ebb/main.m3u8
 Retake E-sport Live	http 429	https://jmp2.uk/plu-66fd1338ec9d6d00081e0443.m3u8
 Retake E-sport Live	http 429	https://jmp2.uk/plu-69a162eb762ae48b4302fb7c.m3u8
-Retake E-sport Live	http 429	https://jmp2.uk/plu-69a164f76c0414a7ec68de54.m3u8
 Rewind TV	http 404	https://tls-cl.cdnz.cl/rewindtv/live/playlist.m3u8
+Ridiculousness	http 429	https://jmp2.uk/plu-6996296087742204bff43147.m3u8
+RiffTrax	http 429	https://jmp2.uk/plu-58d947b9e420d8656ee101ab.m3u8
 Rotana Cinema KSA	http 403	https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8
 Rotana Classic	http 403	https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/playlist.m3u8
 Rotana Comedy	http 403	https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
@@ -1042,6 +995,7 @@ Rotana Drama	http 403	https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5ad
 RTV	http 404	https://tvsen5.aynaott.com/RtvHD/index.m3u8
 RTV	timeout	http://tvn3.chowdhury-shaheb.com/rtv/index.m3u8
 Rugrats	http 429	https://jmp2.uk/plu-610c09219fc0430007a3fce6.m3u8
+Rugrats	http 429	https://jmp2.uk/plu-5ea7215005d66d0007e8128a.m3u8
 Runtime	http 429	https://jmp2.uk/plu-6086d3f420fc8500075f8dbf.m3u8
 Runtime	http 429	https://jmp2.uk/plu-62c5d80dc6de440007e033eb.m3u8
 Runtime	http 429	https://jmp2.uk/plu-62c5d32e2c48f9000715b6e9.m3u8
@@ -1058,8 +1012,9 @@ Samaa TV (576p) [Not 24/7]	timeout	http://116.90.120.149:8000/play/a01g/index.m3
 Sangeet Bangla (720p)	http 404	https://cdn-4.pishow.tv/live/1143/master.m3u8
 Sangeet Marathi	http 403	https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8
 Sangeet Marathi (720p)	http 404	https://cdn-3.pishow.tv/live/1229/master.m3u8
-Sansad TV 1	timeout	https://mumbai-edge.smartplaytv.in/Sansad1/index.m3u8
+Sansad TV 1	http 404	https://mumbai-edge.smartplaytv.in/Sansad1/index.m3u8
 Sansad TV 1 (1080p) [Not 24/7]	timeout	https://hls.media.nic.in/hls/live/lstv/lstv.m3u8
+Sansad TV 2	timeout	https://playhls.media.nic.in/hls/live/rstv/rstv.m3u8
 Sansad TV 2 (1080p) [Not 24/7]	timeout	https://hls.media.nic.in/hls/live/rstv/rstv.m3u8
 Santvani Channel (576p)	http 404	https://cdn-2.pishow.tv/live/475/master.m3u8
 Sathiyam TV	http 403	https://mumt07.tangotv.in/zHjX9OFlSATHIYAMTV/index.m3u8
@@ -1068,7 +1023,6 @@ Sci Fi (Poland) (1080p)	timeout	http://92.114.85.87:8003/play/a007/index.m3u8
 See TV (576p)	timeout	http://116.90.120.149:8000/play/a01l/index.m3u8
 Sensing Murder	http 429	https://jmp2.uk/plu-5e9ed47c26ebb000074af566.m3u8
 Shandong TV Agricultural Science Channel	ClientConnectorDNSError	http://livealone302.iqilu.com/iqilu/nkpd.m3u8
-Sharnam TV	http 404	https://mumt06.tangotv.in/qYyB8fXVSHARNAMTV/index.m3u8
 Shekinah TV	http 403	https://mumt03.tangotv.in/Dsly5z3HSHEKINAHTV/index.m3u8
 Shekinah TV (1080p)	http 404	https://livetv.timeiptv.in/ShekinahNewsIndia/955ad3298db330b5ee880c2c9e6f23a0.sdp/chunks.m3u8
 Shemaroo Bollywood	http 500	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8
@@ -1087,9 +1041,7 @@ Sindh TV	http 404	https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u
 Sirasa TV	http 403	https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8
 Siri Kannada	http 403	https://mumt03.tangotv.in/Dsly5z3HSIRIKANNADA/index.m3u8
 Siri Kannada All Time	http 403	https://mumt07.tangotv.in/zHjX9OFlSIRIKANNADAALLTIME/index.m3u8
-Sitcom Legends	http 429	https://jmp2.uk/plu-633354b63df9700007f6a1b7.m3u8
 Siyatha TV	http 403	https://str001.peotv.lk/ndrm/live/siyatha/master.m3u8
-Sketchy AF	http 429	https://jmp2.uk/plu-67882c1c7b11714b795c2008.m3u8
 Sky Arts Ⓢ	timeout	http://92.114.85.62:8000/play/a00a
 Sky Cinema Action	http 403	http://109.169.87.42:8080/stream/26/index.m3u8
 Sky Cinema Collection	http 403	http://109.169.87.42:8080/stream/18/index.m3u8
@@ -1105,8 +1057,6 @@ Sky Sport News	http 403	http://94.130.48.67:8042/stream/49/index.m3u8
 Sky Sport Tennis	http 403	http://94.130.48.67:8042/stream/55/index.m3u8
 Sky Sport Top Event	http 403	http://94.130.48.67:8042/stream/50/index.m3u8
 Sky Sports 2	http 404	http://200.115.120.1:8000/play/ca82266/index.m3u8
-Smithsonian Channel Pluto TV	http 429	https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8
-Smithsonian Channel Pluto TV	http 429	https://jmp2.uk/plu-63a084934734f30007457b2c.m3u8
 Smithsonian Channel Selects	http 429	https://jmp2.uk/plu-61fb988e032c0100077d5252.m3u8
 Smithsonian Channel Selects	http 429	https://jmp2.uk/plu-61fb9907b1b78d000717ed9f.m3u8
 Smithsonian Channel Selects	http 429	https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
@@ -1127,9 +1077,7 @@ Sony Max 2 (576p)	timeout	http://103.178.78.151:7505/play/a0uo/index.m3u8
 Sony Max HD (1080p)	ClientConnectorError	http://103.167.255.18:8085/play/a0kp/index.m3u8
 Sony Movies	timeout	http://45.177.114.115/SONY_MOVIES/index.m3u8
 Sony Movies Latin America	http 403	https://cdn-5.nxplay.com.br/SONY_MOVIES/index.m3u8
-Sony Movies Latin America	http 404	http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 Sony One Competencias	http 429	https://jmp2.uk/plu-662bf39756fc840008f25cb9.m3u8
-Sony One Shark Tank Brasil	http 429	https://jmp2.uk/plu-6647c0b91050b60008390de4.m3u8
 Sony One Shark Tank México	http 429	https://jmp2.uk/plu-6647c02422494d000804b13a.m3u8
 Sony Pal (576p)	timeout	http://103.178.78.151:7505/play/a1tu/index.m3u8
 Sony SAB (576p)	ClientConnectorError	http://103.167.255.18:8085/play/a0k8/index.m3u8
@@ -1138,26 +1086,16 @@ Sony Sports Ten 3 Hindi (576p)	timeout	http://103.178.78.151:7505/play/a1pv/inde
 Sony Wah (576p)	timeout	http://103.178.78.151:7505/play/a1u5/index.m3u8
 Sony Yay! (576p)	timeout	http://103.178.78.151:7505/play/a0ux/index.m3u8
 Sooriyan TV	ClientConnectorSSLError	https://live20.bozztv.com/giatv/giatv-Infinittyott/Infinittyott/playlist.m3u8
-South Park	http 429	https://jmp2.uk/plu-62bdb1c5e25122000798ac79.m3u8
-South Park En Francais	http 429	https://jmp2.uk/plu-62bdb919d36cbd0007e6ab8a.m3u8
-South Park: Cartman Collection	http 429	https://jmp2.uk/plu-65df4934f7f0af0008c32545.m3u8
-South Park: Colecao Cartman	http 429	https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8
-South Park: Colecao Kenny	http 429	https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8
 South Park: Colecao Kyle	http 429	https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8
 South Park: Colecao Stan	http 429	https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8
-South Park: Coleccion Cartman	http 429	https://jmp2.uk/plu-65df731cec9fda0008b7aa8d.m3u8
 South Park: Coleccion Kenny	http 429	https://jmp2.uk/plu-65df7272ec9fda0008b7a970.m3u8
-South Park: Coleccion Kyle	http 429	https://jmp2.uk/plu-65df73520d4561000817c29b.m3u8
-South Park: Coleccion Stan	http 429	https://jmp2.uk/plu-65df72db18036500081a8292.m3u8
 South Park: Kenny Collection	http 429	https://jmp2.uk/plu-65df47f428730900089f83ac.m3u8
 South Park: Kyle Collection	http 429	https://jmp2.uk/plu-65df49b30d45610008172c5b.m3u8
 South Park: Stan Collection	http 429	https://jmp2.uk/plu-65df48ba28730900089f8480.m3u8
 South Park: Welcome to Canada!	http 429	https://jmp2.uk/plu-663115d923e24f000843b49c.m3u8
 Space Live powered by sen	http 429	https://jmp2.uk/plu-69a554497ed3b3fff0b9ca80.m3u8
-Spike Pluto TV	http 429	https://jmp2.uk/plu-5812bcc8237a6ff45d16c407.m3u8
 Spondon	http 404	https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8
 SpongeBob Schwammkopf	http 429	https://jmp2.uk/plu-5d00e8adaab96b5635b2a005.m3u8
-SpongeBob SquarePants	http 429	https://jmp2.uk/plu-63f87d057533d80008ab9549.m3u8
 SRK TV	http 404	https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 Star Bharat HD (1080p)	timeout	https://live.dinesh29.com.np/stream/jiotvplus/starbharathd/master.m3u8
 Star Bharat HD (1080p)	timeout	http://103.178.78.151:7505/play/a1qb/index.m3u8
@@ -1221,6 +1159,7 @@ StarPlus (576p)	ClientConnectorError	http://103.167.255.18:8085/play/a0k5/index.
 StarPlus HD (1080p)	timeout	https://live.dinesh29.com.np/stream/jiotvplus/starplushd/master.m3u8
 StarPlus HD (1080p)	timeout	http://103.178.78.151:7505/play/a0uh/index.m3u8
 Starz Encore Spanish	timeout	http://168.228.44.241:9998/play/a0e1/index.m3u8
+Steelbird Music	http 404	https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
 Studio One + (720p)	http 404	https://cdn-1.pishow.tv/live/276/master.m3u8
 Sun Neo (576p)	timeout	http://103.78.149.54:8000/play/a00y/index.m3u8
 Sun Surya	http 403	https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8
@@ -1229,17 +1168,13 @@ Sundance TV (Poland) (576i) Ⓢ	timeout	http://92.114.85.87:8003/play/a004/index
 Super Hungama (576p)	ClientConnectorError	http://103.167.255.18:8085/play/a0lk/index.m3u8
 Super! iCarly	http 429	https://jmp2.uk/plu-609401db8cf51c00084b592e.m3u8
 Super! Pop	http 429	https://jmp2.uk/plu-6093f7b5bb49b90007cecaad.m3u8
-Super! SpongeBob	http 429	https://jmp2.uk/plu-6093f9281db477000759fce0.m3u8
 Supernatural Drama	http 429	https://jmp2.uk/plu-5f24662bebe0f0000767de32.m3u8
-Suriyan TV	http 503	https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8
-Survivor	http 429	https://jmp2.uk/plu-6874ac742704ca31d815b8ed.m3u8
 Survivor México	http 429	https://jmp2.uk/plu-69fca9dd14a5dfae8875a3be.m3u8
 Surya TV (1080p)	http 403	https://livestream10.sunnxt.com/DolbyVision/SuryaTV_HDR/SuryaTV_HDR_Endpoints/SuryaTV-HDR10-IN-index.m3u8
 SVBC 2	http 403	https://mumt03.tangotv.in/Dsly5z3HSVBC2TAMIL/index.m3u8
 SVBC 4	http 404	https://fta.ektv.in/live/621/master.m3u8
 Swadesh News	http 403	https://mumt03.tangotv.in/Dsly5z3HSWADESHNEWS/index.m3u8
 Swadesh News (720p)	http 404	https://cdn-2.pishow.tv/live/465/master.m3u8
-Swantham	http 404	http://cloud.logichost.in:1935/SWANTHAM/live/index.m3u8
 Swaraj Express SMBC (720p) [Not 24/7]	http 404	https://cdn-2.pishow.tv/live/477/master.m3u8
 Swarnavahini	http 403	https://str001.peotv.lk/ndrm/live/swarnawahini/master.m3u8
 Swarnavahini	http 403	https://teledrama.ebc.lk/TTT/proxy.php
@@ -1252,21 +1187,19 @@ Talent TV	empty manifest	http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.
 Talkin Live Classics TV	http 404	https://2-fss-1.streamhoster.com/pl_122/206338-3120682-1/playlist.m3u8
 Talking Pictures TV Ⓢ	http 403	http://92.114.85.72:8000/play/a0la
 Talking Pictures TV Ⓢ	timeout	http://92.114.85.79:8000/play/a0bt
-Tarang TV	http 404	https://mumbai-edge.smartplaytv.in/tarang/index.m3u8
-Teen Mom	http 429	https://jmp2.uk/plu-6127e12ed140e900077e7b6f.m3u8
-Teenage Mutant Ninja Turtles	http 429	https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8
+Tarang TV	timeout	https://mumbai-edge.smartplaytv.in/tarang/index.m3u8
 Tehzeeb TV (720p)	http 404	https://cdn-4.pishow.tv/live/239/master.m3u8
-Telemundo Telenovelas Clasicas	http 429	https://jmp2.uk/plu-5cf96cc422df39f1a338d165.m3u8
 Teletubbies	http 429	https://jmp2.uk/plu-66a10eeb46762a0008201e85.m3u8
 Teletubbies	ClientConnectorDNSError	https://dhx-teletubbies-2-it.samsung.wurl.tv/playlist.m3u8
 Ten Sports Pakistan	timeout	http://121.91.61.106:8000/play/a04h/index.m3u8
-Terra Mater WILD	http 429	https://jmp2.uk/plu-65b923f90cb1a100088a03ab.m3u8
 Thanthi One	http 403	https://mumt07.tangotv.in/zHjX9OFlTHANTHIONE/index.m3u8
 Thanthi TV	http 403	https://mumt03.tangotv.in/Dsly5z3HTHANTHITV/index.m3u8
 The Addams Family	http 429	https://jmp2.uk/plu-5d81607ab737153ea3c1c80e.m3u8
 The Amazing Race	http 429	https://jmp2.uk/plu-5f21e8a6e2f12b000755afdb.m3u8
 The Andy Griffith Show	http 429	https://jmp2.uk/plu-62e9145ec07f2a00070e68dc.m3u8
+The Andy Griffith Show	http 429	https://jmp2.uk/plu-60f75178e7f8aa0007e9c259.m3u8
 The Asylum	http 429	https://jmp2.uk/plu-5f8ece1a89d79800072510e6.m3u8
+The Asylum	http 429	https://jmp2.uk/plu-62e8d5369e48940007fc1dc1.m3u8
 The Beverly Hillbillies	http 429	https://jmp2.uk/plu-6565fefdc917a50008485cc6.m3u8
 The Bob Ross Channel	http 429	https://jmp2.uk/plu-5f36d726234ce10007784f2a.m3u8
 The Challenge	http 429	https://jmp2.uk/plu-64f8a22a3efb510008245df0.m3u8
@@ -1279,6 +1212,7 @@ The Judge Judy Channel	http 429	https://jmp2.uk/plu-6283d51144ad8f0007fa382d.m3u
 The Judge Judy Channel	http 429	https://jmp2.uk/plu-62e92e536f28870007fa9b3a.m3u8
 The Love Boat	http 429	https://jmp2.uk/plu-5f7794a788d29000079d2f07.m3u8
 The NBA Channel	http 429	https://jmp2.uk/plu-6792c30abc03978b9b8bb832.m3u8
+The New Detectives	http 429	https://jmp2.uk/plu-62bdabbc5611f2000761ca30.m3u8
 The New Detectives	http 429	https://jmp2.uk/plu-5ea71d48af1d0b0007d837f4.m3u8
 The New Detectives	http 429	https://jmp2.uk/plu-5aea40b35126c2157123aa64.m3u8
 The Pet Collective	http 429	https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8
@@ -1287,11 +1221,11 @@ The Price Is Right	http 429	https://jmp2.uk/plu-643f035d5a0cd50008361534.m3u8
 The Price Is Right: The Barker Era	http 429	https://jmp2.uk/plu-64c220e15dc1660008a79c96.m3u8
 The Rifleman	http 429	https://jmp2.uk/plu-5e825550e758c700077b0aef.m3u8
 The Smurfs	http 429	https://jmp2.uk/plu-68b5a97fc8ef6afa31138718.m3u8
-The Walking Dead by AMC	http 429	https://jmp2.uk/plu-678aa104680721c77c506746.m3u8
-The Walking Dead by AMC	http 429	https://jmp2.uk/plu-678aa0b3680721c77c5035dd.m3u8
+The Walking Dead Universe	http 429	https://jmp2.uk/plu-62fa8176b9884200074ef5ae.m3u8
 The Wild Wild West	http 429	https://jmp2.uk/plu-6964bc3806d76f50db3e315e.m3u8
 The Wild Wild West	http 429	https://jmp2.uk/plu-6964bca2a6c400fd418854a2.m3u8
 The Wild Wild West	http 429	https://jmp2.uk/plu-6964bcf9ae33e24d911d7e1c.m3u8
+The Wild Wild West	http 429	https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8
 Thendral TV (576p)	http 404	https://live.thendralcloud.in/thendraltv/d0dbe915091d400bd8ee7f27f0791303.sdp/chunks.m3u8
 Thikrayat TV	ClientConnectorDNSError	https://m3u8-byte.alwaysdata.net/live/3.m3u8
 Thornton 8	http 403	https://reflect-thornton.cablecast.tv/live-4/live/live.m3u8
@@ -1300,7 +1234,6 @@ Three's Company	http 429	https://jmp2.uk/plu-5ef3977e5d773400077de284.m3u8
 Times Now	http 403	https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/timesnow/timesnow_master.m3u8
 Times Now Navbharat (1080p) [Geo-blocked]	TooManyRedirects	https://amg01448-samsungin-tinnavbharat-samsungin-ad-m8.amagi.tv/playlist/amg01448-samsungin-tinnavbharat-samsungin/playlist.m3u8
 Tiny House Nation	http 429	https://jmp2.uk/plu-6540ff4f7312a40008297b59.m3u8
-TLC Latin America	http 404	http://38.134.250.110:8000/play/a00n/index.m3u8
 TMC	ClientConnectorDNSError	https://s13.tntendirect.com/tmc/live/playlist.m3u8
 TMC	timeout	http://151.80.18.177:86/TMC/index.m3u8
 TNL TV	http 403	https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
@@ -1310,9 +1243,12 @@ TNT Series Latin America	http 403	https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/
 TNT Sports	http 403	http://205.235.6.29:8000/play/a0xa/index.m3u8
 TNT Sports	http 404	http://209.45.101.130:8040/play/a03s/index.m3u8
 TNT Sports Premium	http 404	https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8
+Tokusato	http 429	https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8
 Tokusato	http 429	https://jmp2.uk/plu-5ff608e60e2996000768c366.m3u8
 Toon Time	http 404	https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8
+Top Gear	http 429	https://jmp2.uk/plu-636adc255bcf470007d6e0e2.m3u8
 Tortues Ninja TV	http 429	https://jmp2.uk/plu-62e9566e27ce19000732ec85.m3u8
+Tosh.0	http 429	https://jmp2.uk/plu-5dae084727c8af0009fe40a4.m3u8
 Total TV Haryana (576p)	http 404	https://cdn-2.pishow.tv/live/1522/master.m3u8
 Totally Turtles	http 429	https://jmp2.uk/plu-62e95265c9fd030007268fb9.m3u8
 Totally Turtles	http 429	https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8
@@ -1324,22 +1260,17 @@ TSN TeleSondrio News	timeout	https://59d8c0cee6f3d.streamlock.net/tsn/tsn_mobile
 TSN TeleSondrio News	http 404	http://wms.shared.streamshow.it/tsn/tsn_mobile/playlist.m3u8
 Turma da Monica	http 429	https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8
 TV Derana	http 403	https://str001.peotv.lk/ndrm/live/derana/master.m3u8
-TV Land Drama	http 429	https://jmp2.uk/plu-5d40bebc5e3d2750a2239d7e.m3u8
-TV Land Sitcoms	http 429	https://jmp2.uk/plu-5c2d64ffbdf11b71587184b8.m3u8
+TV13 Gujarati	empty manifest	https://live.wrencdn.in/wrencdn/hls/tv13_web/index.m3u8
 TV5 Kannada	http 403	https://mumt07.tangotv.in/zHjX9OFlTV5KANNADA/index.m3u8
 TV5 News	http 403	https://mumt07.tangotv.in/zHjX9OFlTV5NEWS/index.m3u8
 TV5 Quebec Canada	timeout	http://23.133.220.149/TV5/index.m3u8
 TV84 (480p)	http 526	https://cdn20.liveonlineservices.com/hls/tv84.m3u8
 TVS Film Noir Network	http 404	https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
 Tweede Kamer: Thorbeckezaal	ClientConnectorDNSError	https://livestream.tweedekamer.nl/live/thorbeckezaal/index.m3u8?hd=1&sourcetimestamps=1&subtitles=live
-UFC	http 429	https://jmp2.uk/plu-66ed3eb27358ce000830df49.m3u8
 Unique TV (576p)	timeout	http://103.78.149.54:8000/play/a01e/index.m3u8
 Universal Comedy	http 403	http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
 Universal Crime	http 403	http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8
-Universal Crime	http 429	https://jmp2.uk/plu-6549341853fc9700083901ac.m3u8
 Univision Tlnovelas	ClientConnectorError	http://45.6.4.35/TELENOVELAS/index.m3u8
-Unsolved Mysteries	http 429	https://jmp2.uk/plu-5bd05b4694d45d266bc951f2.m3u8
-Unsolved Mysteries	http 429	https://jmp2.uk/plu-62e924f2be69bc0007b7d53d.m3u8
 USA Network	timeout	http://200.32.231.178/USA_NETWORK/index.m3u8
 Valam TV Dayro	http 403	https://mumt03.tangotv.in/Dsly5z3HVALAMDAIRO/index.m3u8
 Vanitha TV (720p)	http 404	https://cdn-1.pishow.tv/live/393/master.m3u8
@@ -1352,12 +1283,9 @@ Vendhar TV (720p) [Not 24/7]	http 404	https://cdn-3.pishow.tv/live/1271/master.m
 Verbum TV	timeout	https://edge3-moblive.yuppcdn.net/drm1/smil:verbumtvdrm.smil/index.m3u8
 VH1 Queens of Reality	http 429	https://jmp2.uk/plu-66abefe5d2d50d00082c7d12.m3u8
 Viasat Epic Drama Poland (1080p)	timeout	http://92.114.85.87:8001/play/a00x/index.m3u8
-Viasat Explore	timeout	https://shift03.isp.bg/ViasatExplorer_HD/index.m3u8
 Viasat Explore	timeout	http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
 Viasat Explore	timeout	http://141.94.193.53:80/Viasat_Explore_HD/index.m3u8
-Viasat History	timeout	https://shift03.isp.bg/ViasatHistory_HD/index.m3u8
 Viasat History	timeout	http://141.94.193.53:80/Viasat_History_HD/index.m3u8
-Viasat Nature	timeout	https://shift03.isp.bg/ViasatNature_HD/index.m3u8
 Viasat Nature	timeout	http://141.94.193.53:80/Viasat_Nature_HD/index.m3u8
 Video Star Tv Sicilia	http 404	https://stream9.xdevel.com/video0s976556-1321/stream/playlist.m3u8
 Vijay Super HD (1080p)	timeout	https://live.dinesh29.com.np/stream/jiotvplus/vijaysuperhd/master.m3u8
@@ -1368,11 +1296,8 @@ Vissa TV	http 403	https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8
 Vissa TV (1080p) [Not 24/7]	http 404	https://livestream.rajtvnet.in/hlslive/Admin/px08241089/live/Vissa_Tv/master_1.m3u8
 Vistaar News	http 404	https://vistaarnews.com/livetv-stream/test.m3u8
 Vokta TV	http 403	https://vokta.raytahost.com/live/voktatv/index.m3u8
+Vyas Channel	timeout	https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8
 W Ⓢ	timeout	http://92.114.85.81:8000/play/a03x/index.m3u8
-Walker Texas Ranger	http 429	https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
-Weeds & Nurse Jackie	http 429	https://jmp2.uk/plu-688a44cf5d73ec0a3f49718b.m3u8
-Western TV	http 429	https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8
-Wild at Heart	http 429	https://jmp2.uk/plu-60817936fd2d70000763d2b2.m3u8
 Willow	http 404	https://tvsen5.aynaott.com/willowhd/index.m3u8
 Willow	http 404	https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 Win TV (720p)	http 404	https://cdn-4.pishow.tv/live/1531/master.m3u8
