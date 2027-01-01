@@ -1,7 +1,7 @@
 {
   "iptv-org-api": {
     "ok": true,
-    "channels": 18241
+    "channels": 18243
   },
   "hindi_punjabi": {
     "ok": true,
@@ -37,7 +37,7 @@
   },
   "samsung_us": {
     "ok": false,
-    "error": "HTTP 429"
+    "error": "HTTP 404"
   },
   "animation_iptv": {
     "ok": false,
